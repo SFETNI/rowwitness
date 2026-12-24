@@ -34,8 +34,13 @@ mislead: a wrong fix may pass it. RowWitness works on both problems. It
 - **turns the next failure into a new case** when a repair passes the first one but fails
   on your full local data.
 
-**Status: early research prototype.** All data in this repository is invented and every
-candidate fix is handwritten. RowWitness calls no AI model and sends nothing anywhere.
+**Status: early research prototype, version 0.1.0.** All tables in this repository are invented and
+every candidate fix is handwritten. RowWitness calls no AI model and sends nothing anywhere.
+
+> [!NOTE]
+> **Have you had a data bug you couldn't share?** That is the case this tool is for, and the one we could not
+> test. Please open an issue and say how you got help in the end, and what stopped you from sharing. Don't
+> include any real data. New features wait until we know the need is real.
 
 ## Quickstart
 
@@ -104,6 +109,8 @@ Details, wrong predictions and cautions: [first comparison](docs/hypothesis-comp
 [public values](docs/export-results.md).
 
 ## Supply your own check
+
+To use RowWitness in your own project, install it from this folder with `python -m pip install .`
 
 You need two DataFrames, the key that links them, a function that says whether an input is
 meaningful, and a function that returns `"pass"` or a fixed failure label.
@@ -243,7 +250,8 @@ fixed `test_regression.py`, and a short README.
 <summary><strong>Tested environment</strong></summary>
 
 Windows 11 with Python 3.12.14, pandas 2.2.3 and NumPy 2.3.5. Other systems and versions, including
-pandas 3, are untested. Run the tests with `python -B -m unittest`.
+pandas 3, are untested. Run the tests with `python -B -m unittest`. What changed in each version is in the
+[changelog](CHANGELOG.md).
 
 </details>
 

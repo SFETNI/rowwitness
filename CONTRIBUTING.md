@@ -5,6 +5,14 @@ Bug reports, small fixes and hard questions about the method are welcome.
 **Never post real or confidential data**, including reduced rows. `reduce_tables` returns
 original values. Use invented data that shows the same problem.
 
+## Telling us about a bug you couldn't share
+
+This helps most right now. Without any real data, names or screenshots, tell us:
+
+- what kind of tables were involved, and what went wrong,
+- why you could not share the data,
+- how you got help in the end, and roughly how long it took.
+
 ## Reporting a problem
 
 Please include your Python and pandas versions, a small runnable example with invented data,

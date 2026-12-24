@@ -1,0 +1,23 @@
+[project]
+name = "rowwitness"
+version = "0.1.0"
+description = "Shrink a failing two-table pandas check to a few synthetic rows, then test the fix on your real data."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.2.3,<3"]
+keywords = ["pandas", "debugging", "delta-debugging", "test-case-reduction", "synthetic-data"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3.12",
+    "Private :: Do Not Upload",
+]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
