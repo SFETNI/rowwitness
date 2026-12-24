@@ -3,6 +3,9 @@
 **Status: run on 2026-12-24.** The plan below was written first and its bugs, budgets, predictions
 and decision rule were not edited afterwards. The change log at the end lists every deviation.
 
+**Later change:** this describes the first version of RowWitness. The three bugs it refused can now be shared
+with [public values](export-results.md). That work changed two files listed in `benchmark/frozen.sha256`.
+
 ## Results
 
 <picture>

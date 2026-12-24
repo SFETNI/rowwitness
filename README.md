@@ -82,7 +82,8 @@ one small case, not how often that happens.
 ## Should you just use Hypothesis?
 
 **Often, yes.** [Hypothesis](https://hypothesis.readthedocs.io) generates failing inputs without any
-data. We compared both on eight invented bugs, with the rules fixed before the run:
+data. We compared it with the first version of RowWitness on eight invented bugs, with the rules fixed
+before the run:
 
 <p align="center">
   <picture>
@@ -95,12 +96,12 @@ data. We compared both on eight invented bugs, with the rules fixed before the r
   including the headline one above, and its cases contain no source data.
 - **Consider RowWitness** if you already have data that fails, want to know why *that data* fails, and
   don't have a generator. It keeps the links between your tables as they were.
-- **RowWitness can't yet share** bugs that depend on the text or size of a value, such as an unusual
-  status code. It shrinks them locally, then refuses to export. There is a
-  [plan](docs/export-plan.md) for this, with rules for when to stop.
+- **Since then,** RowWitness can share the other three bugs too, if you give it a
+  [list of public values](#bugs-that-depend-on-a-value). On five new bugs of that kind it shared three.
+  Hypothesis with the same lists shared four, and an expert generator all five.
 
-The [full comparison](docs/hypothesis-comparison.md) has the method, the wrong predictions and the
-cautions.
+Details, wrong predictions and cautions: [first comparison](docs/hypothesis-comparison.md),
+[public values](docs/export-results.md).
 
 ## Supply your own check
 
@@ -131,6 +132,37 @@ print(small.label, small.tables, small.stats)
 > `small.tables` still holds **your original rows**. Do not share it. Before sharing you need
 > `substitute`, with a rule for every column, and then `verify`. `build_case` in
 > [sales_demo.py](sales_demo.py) shows the full sequence.
+
+### Bugs that depend on a value
+
+Plain rules turn `UNPAID` into `status_0`, which can erase the bug. For such a column, declare values that
+are safe to publish. RowWitness tries them until the small case fails the same way:
+
+```python
+from rowwitness import Alias, Choose, Rank, find_substitution
+
+orders["status"] = ["PAID", "NEW", "UNPAID"]
+
+def check(orders, profiles):
+    treated_as_paid = orders["status"].str.contains("PAID")
+    return "pass" if (treated_as_paid == (orders["status"] == "PAID")).all() else "wrong-status"
+
+source = {"orders": orders, "profiles": profiles}
+small = reduce_tables(source, Link("orders", "profiles", "customer", "customer_id"), check, is_valid)
+customer = Alias("customer", "customer_")
+rules = {
+    "orders": {"order_no": Rank("order"), "customer": customer,
+               "status": Choose("status", ["NEW", "PAID", "paid", "PAID ", "PREPAID"])},
+    "profiles": {"customer_id": customer, "region": Alias("region", "region_")},
+}
+shared = find_substitution(small.tables, rules, check, is_valid, small.label, source=source)
+print(shared.tables["orders"], shared.public_values)
+```
+
+- **Start with ordinary values, then add edge cases.** `blocking_columns` names the columns that need a list.
+- **Never put a private value in a list.** Anything in it can be exported. Review `public_values`.
+- **The trigger can differ from yours.** Here the data had `UNPAID` and the export has `PREPAID`.
+  In our tests, a wrong repair often passed the first case, so always test repairs on your full data.
 
 To investigate a crash, catch the exception type you expect inside `check` and return a fixed
 label for it. An exception that escapes is never counted as a success.
@@ -180,8 +212,9 @@ fixed `test_regression.py`, and a short README.
   relies on a known-correct reference calculation.
 - Two tables, one single-column key, and boolean, integer, float, timezone-free datetime or text
   columns. Missing text values and categoricals are refused.
-- Substitution handles text and numbers only. It keeps order and equality but not spacing, so bugs
-  that depend on magnitudes, formats or gaps are refused. In our comparison that was three bugs of eight.
+- Substitution handles text and numbers only. It keeps order and equality but not spacing. Bugs that depend
+  on magnitudes, formats or gaps need public values, and are refused if no declared value triggers them.
+- Keys must be equal in both tables. If one writes `LAB-ABC12` and the other `ABC12`, reduction can fail.
 - No further single deletion of the kind the search tries will work on a result. It may still not be
   the smallest possible case, and the same label does not prove the same cause.
 - Two repeated runs catch some unstable checks, not all of them.
@@ -197,7 +230,7 @@ fixed `test_regression.py`, and a short README.
 | `sales_demo.py`, `orders_demo.py` | The two examples and their rules |
 | `templates/sales_regression.py` | The fixed test copied into a sales export |
 | `tests/` | Tests for the code, the benchmark problems and this page |
-| `benchmark/`, `docs/` | The comparison with Hypothesis: problems, raw records and report |
+| `benchmark/`, `docs/` | The comparisons with Hypothesis: problems, raw records, plans and reports |
 | `tools/make_assets.py`, `assets/` | Draws the animations and the comparison from real runs |
 | `demo.py`, `joins.py`, `replay.py`, `test_reprotable.py`, `examples/` | The original ReproTable prototype, unchanged. The sales example reuses its generator, reference check and joins. |
 

@@ -119,4 +119,20 @@ No new download is needed. The new run is smaller than the last one, which took 
 
 ## Change log
 
-None.
+**2026-12-24, before any evaluation run:**
+
+- **How RowWitness uses the lists.** As a user would: first the plain rules, then lists for the columns that
+  `blocking_columns` names, then every list that is long enough. The 500 attempts are shared by all stages.
+- **The repair loop fails on a bug** when, in more than 4 of 20 runs, the first export accepts the partial
+  repair and no shareable second case rejects it.
+- **The five bugs exported before, and both clean controls, are run again** with the new code.
+- **Expert generators for the new problems** come from a third author, who also sees only the dictionary.
+- **H-vocab** uses the lists wherever there is one, and the generic values elsewhere.
+- One new problem links its tables on two columns. RowWitness supports one link column, so it is told one.
+- **Seen before the freeze:** a crash check ran every pairing once and printed crashes only. It showed that
+  H-vocab cannot build valid `parcels` tables, because every carrier needs all three weight bands. So the
+  last decision rule is read strictly: if H-vocab misses a bug only because it built no valid input, and
+  H-expert shares that bug, it does not count in favour of RowWitness.
+- Runs use separate processes, because Python's shared process pool crashed twice on Windows.
+- `benchmark/frozen.sha256` describes the code of the first comparison. This work changes
+  `rowwitness/synthesis.py` and `rowwitness/__init__.py`, so those two no longer match it.

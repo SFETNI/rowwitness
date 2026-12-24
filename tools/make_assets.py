@@ -234,7 +234,7 @@ def comparison(theme):
     """One cell per bug and approach. Icon, colour and count all carry the outcome."""
     records = json.loads((ROOT / "benchmark" / "results.json").read_text(encoding="utf-8"))["records"]
     body = ['<rect x=".5" y=".5" width="959" height="559" rx="14" fill="{bg}" stroke="{line}"/>',
-            text(32, 46, "Expert Hypothesis covers every bug. RowWitness can’t share three of them.", 22,
+            text(32, 46, "Expert Hypothesis shared all eight bugs. RowWitness’s first version shared five.", 22,
                  weight=700)]
     left = {name: 300 + 164 * i for i, name in enumerate(APPROACHES)}
     for name, (title, detail) in APPROACHES.items():

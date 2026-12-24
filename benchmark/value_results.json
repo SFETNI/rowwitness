@@ -1,0 +1,11900 @@
+{
+ "about": {
+  "python": "3.12.14",
+  "processes": 7,
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "hypothesis": "6.178.0"
+ },
+ "records": [
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 3.047,
+   "stopped": null,
+   "shareable": true,
+   "checks": 52,
+   "validity_calls": 74,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 1.724,
+   "stopped": null,
+   "shareable": true,
+   "checks": 28,
+   "validity_calls": 36,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 2.768,
+   "stopped": null,
+   "shareable": true,
+   "checks": 48,
+   "validity_calls": 60,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 3.134,
+   "stopped": null,
+   "shareable": true,
+   "checks": 50,
+   "validity_calls": 63,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 2.103,
+   "stopped": null,
+   "shareable": true,
+   "checks": 33,
+   "validity_calls": 39,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 0.585,
+   "stopped": null,
+   "shareable": true,
+   "checks": 46,
+   "validity_calls": 53,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 2.541,
+   "stopped": null,
+   "shareable": true,
+   "checks": 43,
+   "validity_calls": 64,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 2.348,
+   "stopped": null,
+   "shareable": true,
+   "checks": 37,
+   "validity_calls": 48,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 4.078,
+   "stopped": null,
+   "shareable": true,
+   "checks": 80,
+   "validity_calls": 124,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 2.326,
+   "stopped": null,
+   "shareable": true,
+   "checks": 51,
+   "validity_calls": 72,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 2.855,
+   "stopped": null,
+   "shareable": true,
+   "checks": 74,
+   "validity_calls": 112,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 6.434,
+   "stopped": null,
+   "shareable": true,
+   "checks": 98,
+   "validity_calls": 150,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 1.897,
+   "stopped": null,
+   "shareable": true,
+   "checks": 30,
+   "validity_calls": 39,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 3.902,
+   "stopped": null,
+   "shareable": true,
+   "checks": 68,
+   "validity_calls": 119,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 3.181,
+   "stopped": null,
+   "shareable": true,
+   "checks": 60,
+   "validity_calls": 80,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 0.985,
+   "stopped": null,
+   "shareable": true,
+   "checks": 38,
+   "validity_calls": 46,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 3.291,
+   "stopped": null,
+   "shareable": true,
+   "checks": 68,
+   "validity_calls": 94,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 1.419,
+   "stopped": null,
+   "shareable": true,
+   "checks": 27,
+   "validity_calls": 32,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 2.562,
+   "stopped": null,
+   "shareable": true,
+   "checks": 48,
+   "validity_calls": 61,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 2.124,
+   "stopped": null,
+   "shareable": true,
+   "checks": 37,
+   "validity_calls": 46,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 1.353,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 58,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 1.771,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 66,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 1.599,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 69,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 2.317,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 89,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 1.829,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 63,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 0.318,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 75,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 1.626,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 83,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 1.827,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 83,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 1.743,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 75,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 1.55,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 83,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 0.267,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 62,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 0.396,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 38,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 2.292,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 84,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 1.812,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 72,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 2.18,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 86,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 1.726,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 84,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 2.12,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 82,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 1.981,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 83,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 2.551,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 87,
+   "shareable": true
+  },
+  {
+   "problem": "shipments",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 1.778,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 83,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 7.168,
+   "stopped": null,
+   "shareable": true,
+   "checks": 77,
+   "validity_calls": 155,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 40.93,
+   "stopped": null,
+   "shareable": true,
+   "checks": 168,
+   "validity_calls": 562,
+   "rows": [
+    1,
+    6
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 17.797,
+   "stopped": null,
+   "shareable": true,
+   "checks": 98,
+   "validity_calls": 191,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 11.538,
+   "stopped": null,
+   "shareable": true,
+   "checks": 67,
+   "validity_calls": 121,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 15.493,
+   "stopped": null,
+   "shareable": true,
+   "checks": 75,
+   "validity_calls": 185,
+   "rows": [
+    2,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 6.108,
+   "stopped": null,
+   "shareable": true,
+   "checks": 75,
+   "validity_calls": 129,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 6.136,
+   "stopped": null,
+   "shareable": true,
+   "checks": 70,
+   "validity_calls": 105,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 4.848,
+   "stopped": null,
+   "shareable": true,
+   "checks": 61,
+   "validity_calls": 92,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 21.082,
+   "stopped": null,
+   "shareable": true,
+   "checks": 139,
+   "validity_calls": 533,
+   "rows": [
+    2,
+    8
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 11.841,
+   "stopped": null,
+   "shareable": true,
+   "checks": 111,
+   "validity_calls": 207,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 4.667,
+   "stopped": null,
+   "shareable": true,
+   "checks": 60,
+   "validity_calls": 84,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 2.955,
+   "stopped": null,
+   "shareable": true,
+   "checks": 36,
+   "validity_calls": 63,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 10.955,
+   "stopped": null,
+   "shareable": true,
+   "checks": 111,
+   "validity_calls": 203,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 18.874,
+   "stopped": null,
+   "shareable": true,
+   "checks": 174,
+   "validity_calls": 412,
+   "rows": [
+    1,
+    6
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 14.363,
+   "stopped": null,
+   "shareable": true,
+   "checks": 136,
+   "validity_calls": 318,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 3.744,
+   "stopped": null,
+   "shareable": true,
+   "checks": 51,
+   "validity_calls": 99,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 4.213,
+   "stopped": null,
+   "shareable": true,
+   "checks": 51,
+   "validity_calls": 75,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 3.915,
+   "stopped": null,
+   "shareable": true,
+   "checks": 41,
+   "validity_calls": 63,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 8.301,
+   "stopped": null,
+   "shareable": true,
+   "checks": 92,
+   "validity_calls": 181,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 3.704,
+   "stopped": null,
+   "shareable": true,
+   "checks": 63,
+   "validity_calls": 91,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 2.517,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 29,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 2.615,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 28,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 2.585,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 29,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 2.725,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 3.073,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 0.423,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 25,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 2.143,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 1.986,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 1.827,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 1.824,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 24,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 1.265,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 28,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 2.761,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 29,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 2.254,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 1.888,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 28,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 1.994,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 28,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 1.944,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 2.055,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 28,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 2.526,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 2.106,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true
+  },
+  {
+   "problem": "sales",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 2.544,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 1.825,
+   "stopped": null,
+   "shareable": true,
+   "checks": 32,
+   "validity_calls": 35,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 2.283,
+   "stopped": null,
+   "shareable": true,
+   "checks": 47,
+   "validity_calls": 53,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 2.013,
+   "stopped": null,
+   "shareable": true,
+   "checks": 36,
+   "validity_calls": 41,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 1.719,
+   "stopped": null,
+   "shareable": true,
+   "checks": 27,
+   "validity_calls": 33,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 3.054,
+   "stopped": null,
+   "shareable": true,
+   "checks": 51,
+   "validity_calls": 60,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 2.102,
+   "stopped": null,
+   "shareable": true,
+   "checks": 41,
+   "validity_calls": 47,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 1.632,
+   "stopped": null,
+   "shareable": true,
+   "checks": 35,
+   "validity_calls": 43,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 2.06,
+   "stopped": null,
+   "shareable": true,
+   "checks": 41,
+   "validity_calls": 53,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 1.546,
+   "stopped": null,
+   "shareable": true,
+   "checks": 25,
+   "validity_calls": 28,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 2.034,
+   "stopped": null,
+   "shareable": true,
+   "checks": 42,
+   "validity_calls": 49,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 1.001,
+   "stopped": null,
+   "shareable": true,
+   "checks": 37,
+   "validity_calls": 39,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 1.55,
+   "stopped": null,
+   "shareable": true,
+   "checks": 29,
+   "validity_calls": 35,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 2.89,
+   "stopped": null,
+   "shareable": true,
+   "checks": 59,
+   "validity_calls": 70,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 1.544,
+   "stopped": null,
+   "shareable": true,
+   "checks": 29,
+   "validity_calls": 34,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 1.774,
+   "stopped": null,
+   "shareable": true,
+   "checks": 44,
+   "validity_calls": 51,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 2.483,
+   "stopped": null,
+   "shareable": true,
+   "checks": 48,
+   "validity_calls": 56,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 1.533,
+   "stopped": null,
+   "shareable": true,
+   "checks": 37,
+   "validity_calls": 44,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 1.417,
+   "stopped": null,
+   "shareable": true,
+   "checks": 40,
+   "validity_calls": 44,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 1.051,
+   "stopped": null,
+   "shareable": true,
+   "checks": 24,
+   "validity_calls": 28,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 1.661,
+   "stopped": null,
+   "shareable": true,
+   "checks": 32,
+   "validity_calls": 37,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 0.931,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 34,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 0.901,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 1.165,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 1.075,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 0.926,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 1.082,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 1.105,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 0.814,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 0.926,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 35,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 0.857,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 35,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 0.194,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 0.179,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 1.115,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 35,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 1.062,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 0.929,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 0.212,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 0.424,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 0.968,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 1.113,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "bookings",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 0.999,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 1.123,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 0.991,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 1.067,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 1.158,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 1.037,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 1.024,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 0.704,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 0.846,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 0.907,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 0.849,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 1.223,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 0.943,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 0.892,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 0.885,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 1.063,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 1.338,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 0.861,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 1.105,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 0.883,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 0.873,
+   "stopped": null,
+   "shareable": true,
+   "checks": 3,
+   "validity_calls": 3,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 1.338,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 1.205,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 1.542,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 1.393,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 1.366,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 1.003,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 1.245,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 1.438,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 1.254,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 1.31,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 0.81,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 1.468,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 1.261,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 1.183,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 1.197,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 1.245,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 0.987,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 1.072,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 0.961,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "trips",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 0.863,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 10.183,
+   "stopped": null,
+   "shareable": true,
+   "checks": 64,
+   "validity_calls": 70,
+   "rows": [
+    2,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 16.581,
+   "stopped": null,
+   "shareable": true,
+   "checks": 126,
+   "validity_calls": 183,
+   "rows": [
+    4,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 15.456,
+   "stopped": null,
+   "shareable": true,
+   "checks": 117,
+   "validity_calls": 170,
+   "rows": [
+    4,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 30.338,
+   "stopped": null,
+   "shareable": true,
+   "checks": 174,
+   "validity_calls": 321,
+   "rows": [
+    7,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 32.56,
+   "stopped": null,
+   "shareable": true,
+   "checks": 259,
+   "validity_calls": 559,
+   "rows": [
+    5,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 11.555,
+   "stopped": null,
+   "shareable": true,
+   "checks": 163,
+   "validity_calls": 229,
+   "rows": [
+    3,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 12.054,
+   "stopped": null,
+   "shareable": true,
+   "checks": 173,
+   "validity_calls": 245,
+   "rows": [
+    5,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 8.678,
+   "stopped": null,
+   "shareable": true,
+   "checks": 106,
+   "validity_calls": 133,
+   "rows": [
+    4,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 5.504,
+   "stopped": null,
+   "shareable": true,
+   "checks": 47,
+   "validity_calls": 73,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 4.699,
+   "stopped": null,
+   "shareable": true,
+   "checks": 44,
+   "validity_calls": 53,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 5.784,
+   "stopped": null,
+   "shareable": true,
+   "checks": 59,
+   "validity_calls": 81,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 7.931,
+   "stopped": null,
+   "shareable": true,
+   "checks": 94,
+   "validity_calls": 144,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 12.75,
+   "stopped": null,
+   "shareable": true,
+   "checks": 187,
+   "validity_calls": 270,
+   "rows": [
+    8,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 4.271,
+   "stopped": null,
+   "shareable": true,
+   "checks": 108,
+   "validity_calls": 159,
+   "rows": [
+    3,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 16.07,
+   "stopped": null,
+   "shareable": true,
+   "checks": 182,
+   "validity_calls": 406,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 16.814,
+   "stopped": null,
+   "shareable": true,
+   "checks": 204,
+   "validity_calls": 331,
+   "rows": [
+    8,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 6.431,
+   "stopped": null,
+   "shareable": true,
+   "checks": 92,
+   "validity_calls": 109,
+   "rows": [
+    3,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 7.157,
+   "stopped": null,
+   "shareable": true,
+   "checks": 77,
+   "validity_calls": 164,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 4.178,
+   "stopped": null,
+   "shareable": true,
+   "checks": 40,
+   "validity_calls": 45,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 2.657,
+   "stopped": null,
+   "shareable": true,
+   "checks": 35,
+   "validity_calls": 37,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 3.011,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 3.843,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 6.633,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 4.55,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 3.69,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 0.407,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 2.133,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 1.931,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 2.254,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 2.065,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 2.33,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 2.522,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 29,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 2.594,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 2.55,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 2.244,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 2.379,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 2.294,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 2.43,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 1.976,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 29,
+   "shareable": true
+  },
+  {
+   "problem": "orders",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 2.099,
+   "stage": "blocking",
+   "attempts": 8,
+   "public_values": {
+    "status": [
+     "PAID "
+    ]
+   },
+   "blocked": [
+    "status"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 5.342,
+   "stopped": null,
+   "shareable": true,
+   "checks": 45,
+   "validity_calls": 50,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 6.853,
+   "stopped": null,
+   "shareable": true,
+   "checks": 77,
+   "validity_calls": 86,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 8.358,
+   "stopped": null,
+   "shareable": true,
+   "checks": 76,
+   "validity_calls": 89,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 9.422,
+   "stopped": null,
+   "shareable": true,
+   "checks": 83,
+   "validity_calls": 102,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 7.106,
+   "stopped": null,
+   "shareable": true,
+   "checks": 67,
+   "validity_calls": 82,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 4.093,
+   "stopped": null,
+   "shareable": true,
+   "checks": 100,
+   "validity_calls": 124,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 3.666,
+   "stopped": null,
+   "shareable": true,
+   "checks": 65,
+   "validity_calls": 75,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 3.627,
+   "stopped": null,
+   "shareable": true,
+   "checks": 72,
+   "validity_calls": 101,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 2.523,
+   "stopped": null,
+   "shareable": true,
+   "checks": 34,
+   "validity_calls": 47,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 4.697,
+   "stopped": null,
+   "shareable": true,
+   "checks": 89,
+   "validity_calls": 109,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 2.983,
+   "stopped": null,
+   "shareable": true,
+   "checks": 52,
+   "validity_calls": 64,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 3.127,
+   "stopped": null,
+   "shareable": true,
+   "checks": 50,
+   "validity_calls": 60,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 4.273,
+   "stopped": null,
+   "shareable": true,
+   "checks": 80,
+   "validity_calls": 101,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 3.765,
+   "stopped": null,
+   "shareable": true,
+   "checks": 73,
+   "validity_calls": 89,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 4.76,
+   "stopped": null,
+   "shareable": true,
+   "checks": 119,
+   "validity_calls": 142,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 5.402,
+   "stopped": null,
+   "shareable": true,
+   "checks": 85,
+   "validity_calls": 101,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 3.477,
+   "stopped": null,
+   "shareable": true,
+   "checks": 57,
+   "validity_calls": 69,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 2.768,
+   "stopped": null,
+   "shareable": true,
+   "checks": 45,
+   "validity_calls": 53,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 4.072,
+   "stopped": null,
+   "shareable": true,
+   "checks": 75,
+   "validity_calls": 95,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 3.155,
+   "stopped": null,
+   "shareable": true,
+   "checks": 56,
+   "validity_calls": 67,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 9.961,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 135,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 9.351,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 158,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 8.687,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 154,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 8.909,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 162,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 7.026,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 154,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 4.394,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 155,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 4.298,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 149,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 3.854,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 164,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 4.057,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 164,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 4.891,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 167,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 4.872,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 150,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 6.067,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 181,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 5.828,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 171,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 4.395,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 165,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 2.843,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 166,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 5.35,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 156,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 4.669,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 159,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 2.857,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 97,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 3.271,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 130,
+   "shareable": true
+  },
+  {
+   "problem": "tickets",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 4.597,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "client": [
+     "ACME",
+     "acme"
+    ]
+   },
+   "blocked": [
+    "client"
+   ],
+   "rows": [
+    2,
+    1
+   ],
+   "checks": 156,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 28.685,
+   "stopped": null,
+   "shareable": true,
+   "checks": 159,
+   "validity_calls": 369,
+   "rows": [
+    3,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 26.888,
+   "stopped": null,
+   "shareable": true,
+   "checks": 188,
+   "validity_calls": 333,
+   "rows": [
+    8,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 35.886,
+   "stopped": null,
+   "shareable": true,
+   "checks": 309,
+   "validity_calls": 561,
+   "rows": [
+    16,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 2.962,
+   "stopped": null,
+   "shareable": true,
+   "checks": 62,
+   "validity_calls": 74,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 32.123,
+   "stopped": null,
+   "shareable": true,
+   "checks": 305,
+   "validity_calls": 844,
+   "rows": [
+    20,
+    2
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 18.635,
+   "stopped": null,
+   "shareable": true,
+   "checks": 195,
+   "validity_calls": 425,
+   "rows": [
+    7,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 27.684,
+   "stopped": null,
+   "shareable": true,
+   "checks": 186,
+   "validity_calls": 540,
+   "rows": [
+    2,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 45.632,
+   "stopped": null,
+   "shareable": true,
+   "checks": 279,
+   "validity_calls": 650,
+   "rows": [
+    7,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 14.7,
+   "stopped": null,
+   "shareable": true,
+   "checks": 102,
+   "validity_calls": 191,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 29.44,
+   "stopped": null,
+   "shareable": true,
+   "checks": 199,
+   "validity_calls": 494,
+   "rows": [
+    5,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 7.271,
+   "stopped": null,
+   "shareable": true,
+   "checks": 156,
+   "validity_calls": 373,
+   "rows": [
+    3,
+    2
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 11.356,
+   "stopped": null,
+   "shareable": true,
+   "checks": 114,
+   "validity_calls": 314,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 7.568,
+   "stopped": null,
+   "shareable": true,
+   "checks": 155,
+   "validity_calls": 240,
+   "rows": [
+    6,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 11.213,
+   "stopped": null,
+   "shareable": true,
+   "checks": 154,
+   "validity_calls": 373,
+   "rows": [
+    4,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 4.712,
+   "stopped": null,
+   "shareable": true,
+   "checks": 73,
+   "validity_calls": 97,
+   "rows": [
+    4,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 29.254,
+   "stopped": null,
+   "shareable": true,
+   "checks": 321,
+   "validity_calls": 708,
+   "rows": [
+    14,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 7.548,
+   "stopped": null,
+   "shareable": true,
+   "checks": 133,
+   "validity_calls": 213,
+   "rows": [
+    4,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 8.609,
+   "stopped": null,
+   "shareable": true,
+   "checks": 157,
+   "validity_calls": 251,
+   "rows": [
+    9,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 12.801,
+   "stopped": null,
+   "shareable": true,
+   "checks": 166,
+   "validity_calls": 350,
+   "rows": [
+    5,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 15.661,
+   "stopped": null,
+   "shareable": true,
+   "checks": 204,
+   "validity_calls": 448,
+   "rows": [
+    7,
+    1
+   ]
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 3.265,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 3.146,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 29,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 3.337,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 29,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 3.447,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 3.585,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 0.949,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 1.852,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 1.871,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 1.434,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 1.597,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 34,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 0.485,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 35,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 1.94,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 1.685,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 1.977,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 1.542,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 2.128,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 2.009,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 34,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 1.508,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 1.542,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 27,
+   "shareable": true
+  },
+  {
+   "problem": "usage",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 1.702,
+   "stage": "blocking",
+   "attempts": 2,
+   "public_values": {
+    "units": [
+     1000000
+    ],
+    "rate": [
+     10000
+    ]
+   },
+   "blocked": [
+    "rate",
+    "units"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 28,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 60.061,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 328,
+   "validity_calls": 1151,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 60.026,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 611,
+   "validity_calls": 2396,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 60.007,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 690,
+   "validity_calls": 2242,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 60.049,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 697,
+   "validity_calls": 2805,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 60.025,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 618,
+   "validity_calls": 2245,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 60.099,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 468,
+   "validity_calls": 1487,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 60.082,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 372,
+   "validity_calls": 1304,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 60.033,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 483,
+   "validity_calls": 1668,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 60.016,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 517,
+   "validity_calls": 1634,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 60.021,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 567,
+   "validity_calls": 2019,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 60.01,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 800,
+   "validity_calls": 2700,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 60.164,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 980,
+   "validity_calls": 3444,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 60.05,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 888,
+   "validity_calls": 3300,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 60.023,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 587,
+   "validity_calls": 2109,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 60.031,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 591,
+   "validity_calls": 1915,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 60.2,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 670,
+   "validity_calls": 2277,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 60.014,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 644,
+   "validity_calls": 2341,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 60.02,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 677,
+   "validity_calls": 2410,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 60.015,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 639,
+   "validity_calls": 2323,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 60.041,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 686,
+   "validity_calls": 2361,
+   "rows": null
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 18.479,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 478,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 18.318,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 476,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 18.683,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 527,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 16.092,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 530,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 10.032,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 533,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 11.102,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 475,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 10.663,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 527,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 15.878,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 478,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 15.41,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 477,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 16.05,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 475,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 4.696,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 476,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 7.513,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 478,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 9.379,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 529,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 5.031,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 478,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 7.704,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 530,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 7.404,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 475,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 8.541,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 475,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 9.099,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 531,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 6.823,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 478,
+   "shareable": true
+  },
+  {
+   "problem": "accounts",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 6.051,
+   "stage": "plain",
+   "attempts": 1,
+   "public_values": {},
+   "blocked": [],
+   "rows": [
+    1,
+    51
+   ],
+   "checks": 477,
+   "shareable": true
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 60.047,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 740,
+   "validity_calls": 1363,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 60.038,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 980,
+   "validity_calls": 1673,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 53.96,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1964,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 56.188,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1888,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 60.016,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 963,
+   "validity_calls": 1790,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 60.085,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 638,
+   "validity_calls": 1126,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 60.076,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 557,
+   "validity_calls": 982,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 60.276,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 758,
+   "validity_calls": 1469,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 60.048,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 698,
+   "validity_calls": 1289,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 60.017,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 916,
+   "validity_calls": 1644,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 54.075,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1941,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 40.917,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1792,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 35.299,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1903,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 52.073,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1852,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 60.06,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 892,
+   "validity_calls": 1647,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 60.205,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 986,
+   "validity_calls": 1856,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 56.065,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1763,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 56.095,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1775,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 57.251,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1750,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 57.881,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1764,
+   "rows": null
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 0.506,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 0.432,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 0.317,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 0.454,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 0.427,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 0.035,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 0.034,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 0.043,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 0.041,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 0.035,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 0.103,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 0.098,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 0.101,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 0.093,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 0.101,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 0.197,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 0.17,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 0.193,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 0.231,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "loans",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 0.215,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 0,
+   "seconds": 1.366,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 1,
+   "seconds": 0.916,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 2,
+   "seconds": 0.835,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 3,
+   "seconds": 0.878,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 4,
+   "seconds": 0.687,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 5,
+   "seconds": 0.22,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 6,
+   "seconds": 0.188,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 7,
+   "seconds": 0.397,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 8,
+   "seconds": 1.509,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 9,
+   "seconds": 1.816,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 10,
+   "seconds": 0.613,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 11,
+   "seconds": 0.538,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 12,
+   "seconds": 0.54,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 13,
+   "seconds": 0.694,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 14,
+   "seconds": 0.614,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 15,
+   "seconds": 0.688,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 16,
+   "seconds": 1.062,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 17,
+   "seconds": 1.075,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 18,
+   "seconds": 1.214,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-expert",
+   "run": 19,
+   "seconds": 1.28,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 1.14,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 1.21,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 9,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 0.895,
+   "stopped": null,
+   "shareable": true,
+   "checks": 6,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 2.84,
+   "stopped": null,
+   "shareable": true,
+   "checks": 12,
+   "validity_calls": 71,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 0.508,
+   "stopped": null,
+   "shareable": true,
+   "checks": 6,
+   "validity_calls": 6,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 0.155,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 0.226,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 10,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 1.31,
+   "stopped": null,
+   "shareable": true,
+   "checks": 10,
+   "validity_calls": 15,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 1.473,
+   "stopped": null,
+   "shareable": true,
+   "checks": 9,
+   "validity_calls": 15,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 1.171,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 0.647,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 0.515,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 8,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 0.363,
+   "stopped": null,
+   "shareable": true,
+   "checks": 6,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 2.279,
+   "stopped": null,
+   "shareable": true,
+   "checks": 26,
+   "validity_calls": 72,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 1.06,
+   "stopped": null,
+   "shareable": true,
+   "checks": 25,
+   "validity_calls": 50,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 0.14,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 9,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 0.133,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 0.358,
+   "stopped": null,
+   "shareable": true,
+   "checks": 6,
+   "validity_calls": 9,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 0.626,
+   "stopped": null,
+   "shareable": true,
+   "checks": 8,
+   "validity_calls": 9,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 0.568,
+   "stopped": null,
+   "shareable": true,
+   "checks": 7,
+   "validity_calls": 7,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 60.117,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 60.088,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 60.021,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 60.096,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 60.124,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 60.15,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 60.023,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 60.031,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 60.03,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 60.127,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 60.01,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 60.067,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 60.046,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 60.113,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 60.038,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 60.035,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 60.069,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 60.076,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 60.115,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "samples",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 60.053,
+   "stopped": "limit: time",
+   "shareable": false
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 0,
+   "seconds": 3.232,
+   "stopped": null,
+   "shareable": true,
+   "checks": 100,
+   "validity_calls": 100,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 1,
+   "seconds": 8.77,
+   "stopped": null,
+   "shareable": true,
+   "checks": 201,
+   "validity_calls": 201,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 2,
+   "seconds": 10.87,
+   "stopped": null,
+   "shareable": true,
+   "checks": 280,
+   "validity_calls": 280,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 3,
+   "seconds": 3.337,
+   "stopped": null,
+   "shareable": true,
+   "checks": 73,
+   "validity_calls": 73,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 4,
+   "seconds": 13.215,
+   "stopped": null,
+   "shareable": true,
+   "checks": 288,
+   "validity_calls": 288,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 5,
+   "seconds": 9.58,
+   "stopped": null,
+   "shareable": true,
+   "checks": 193,
+   "validity_calls": 193,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 6,
+   "seconds": 10.278,
+   "stopped": null,
+   "shareable": true,
+   "checks": 198,
+   "validity_calls": 198,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 7,
+   "seconds": 7.74,
+   "stopped": null,
+   "shareable": true,
+   "checks": 182,
+   "validity_calls": 182,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 8,
+   "seconds": 7.139,
+   "stopped": null,
+   "shareable": true,
+   "checks": 155,
+   "validity_calls": 155,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 9,
+   "seconds": 13.412,
+   "stopped": null,
+   "shareable": true,
+   "checks": 300,
+   "validity_calls": 300,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 10,
+   "seconds": 2.892,
+   "stopped": null,
+   "shareable": true,
+   "checks": 98,
+   "validity_calls": 98,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 11,
+   "seconds": 8.282,
+   "stopped": null,
+   "shareable": true,
+   "checks": 300,
+   "validity_calls": 300,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 12,
+   "seconds": 3.439,
+   "stopped": null,
+   "shareable": true,
+   "checks": 149,
+   "validity_calls": 149,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 13,
+   "seconds": 6.521,
+   "stopped": null,
+   "shareable": true,
+   "checks": 241,
+   "validity_calls": 241,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 14,
+   "seconds": 4.849,
+   "stopped": null,
+   "shareable": true,
+   "checks": 202,
+   "validity_calls": 202,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 15,
+   "seconds": 5.359,
+   "stopped": null,
+   "shareable": true,
+   "checks": 133,
+   "validity_calls": 133,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 16,
+   "seconds": 7.191,
+   "stopped": null,
+   "shareable": true,
+   "checks": 191,
+   "validity_calls": 191,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 17,
+   "seconds": 5.422,
+   "stopped": null,
+   "shareable": true,
+   "checks": 159,
+   "validity_calls": 159,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 18,
+   "seconds": 3.531,
+   "stopped": null,
+   "shareable": true,
+   "checks": 95,
+   "validity_calls": 95,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-expert",
+   "run": 19,
+   "seconds": 3.446,
+   "stopped": null,
+   "shareable": true,
+   "checks": 94,
+   "validity_calls": 94,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 1.773,
+   "stopped": null,
+   "shareable": true,
+   "checks": 48,
+   "validity_calls": 71,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 11.104,
+   "stopped": null,
+   "shareable": true,
+   "checks": 123,
+   "validity_calls": 422,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 48.069,
+   "stopped": null,
+   "shareable": true,
+   "checks": 295,
+   "validity_calls": 1716,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 17.521,
+   "stopped": null,
+   "shareable": true,
+   "checks": 153,
+   "validity_calls": 593,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 8.882,
+   "stopped": null,
+   "shareable": true,
+   "checks": 92,
+   "validity_calls": 284,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 15.101,
+   "stopped": null,
+   "shareable": true,
+   "checks": 165,
+   "validity_calls": 329,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 4.536,
+   "stopped": null,
+   "shareable": true,
+   "checks": 67,
+   "validity_calls": 102,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 14.661,
+   "stopped": null,
+   "shareable": true,
+   "checks": 119,
+   "validity_calls": 420,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 28.931,
+   "stopped": null,
+   "shareable": true,
+   "checks": 228,
+   "validity_calls": 858,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 56.716,
+   "stopped": null,
+   "shareable": true,
+   "checks": 290,
+   "validity_calls": 1541,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 4.369,
+   "stopped": null,
+   "shareable": true,
+   "checks": 80,
+   "validity_calls": 120,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 31.809,
+   "stopped": null,
+   "shareable": true,
+   "checks": 298,
+   "validity_calls": 1613,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 16.939,
+   "stopped": null,
+   "shareable": true,
+   "checks": 184,
+   "validity_calls": 1001,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 10.178,
+   "stopped": null,
+   "shareable": true,
+   "checks": 177,
+   "validity_calls": 507,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 7.816,
+   "stopped": null,
+   "shareable": true,
+   "checks": 149,
+   "validity_calls": 443,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 1.164,
+   "stopped": null,
+   "shareable": true,
+   "checks": 28,
+   "validity_calls": 30,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 20.19,
+   "stopped": null,
+   "shareable": true,
+   "checks": 188,
+   "validity_calls": 773,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 60.143,
+   "stopped": "limit: time",
+   "shareable": true,
+   "checks": 431,
+   "validity_calls": 2485,
+   "rows": [
+    4,
+    4
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 6.055,
+   "stopped": null,
+   "shareable": true,
+   "checks": 95,
+   "validity_calls": 192,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 18.12,
+   "stopped": null,
+   "shareable": true,
+   "checks": 157,
+   "validity_calls": 708,
+   "rows": [
+    1,
+    2
+   ]
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 4.15,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 30,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 5.193,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 26,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 28,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 5.148,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 23,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 29,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 5.954,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 28,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 28,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 4.635,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 27,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 7.712,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 25,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 30,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 7.874,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 27,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 10.014,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 30,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 28,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 11.858,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 29,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 28,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 11.343,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 27,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 4.596,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 30,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 5.654,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 28,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 29,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 5.583,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 30,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 27,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 3.71,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 28,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 28,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 3.838,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 30,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 26,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 4.546,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 27,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 5.481,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 29,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 27,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 5.239,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 29,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 26,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 5.382,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 27,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 29,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "devices",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 4.813,
+   "stage": "blocking",
+   "attempts": 44,
+   "public_values": {
+    "version": [
+     "2.0",
+     "10.0"
+    ]
+   },
+   "blocked": [
+    "version"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 28,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 24,
+    "public_values": {
+     "version": [
+      "1.10",
+      "1.1"
+     ]
+    },
+    "blocked": [
+     "version"
+    ],
+    "rows": [
+     1,
+     2
+    ],
+    "checks": 30,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 0,
+   "seconds": 23.963,
+   "stopped": null,
+   "shareable": true,
+   "checks": 543,
+   "validity_calls": 543,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 1,
+   "seconds": 19.542,
+   "stopped": null,
+   "shareable": true,
+   "checks": 403,
+   "validity_calls": 403,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 2,
+   "seconds": 24.242,
+   "stopped": null,
+   "shareable": true,
+   "checks": 701,
+   "validity_calls": 701,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 3,
+   "seconds": 10.66,
+   "stopped": null,
+   "shareable": true,
+   "checks": 436,
+   "validity_calls": 436,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 4,
+   "seconds": 25.181,
+   "stopped": null,
+   "shareable": true,
+   "checks": 632,
+   "validity_calls": 632,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 5,
+   "seconds": 30.843,
+   "stopped": null,
+   "shareable": true,
+   "checks": 453,
+   "validity_calls": 453,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 6,
+   "seconds": 23.482,
+   "stopped": null,
+   "shareable": true,
+   "checks": 463,
+   "validity_calls": 463,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 7,
+   "seconds": 9.386,
+   "stopped": null,
+   "shareable": true,
+   "checks": 209,
+   "validity_calls": 209,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 8,
+   "seconds": 26.97,
+   "stopped": null,
+   "shareable": true,
+   "checks": 561,
+   "validity_calls": 561,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 9,
+   "seconds": 48.155,
+   "stopped": "limit: checks",
+   "shareable": true,
+   "checks": 1000,
+   "validity_calls": 1001,
+   "rows": [
+    2,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 10,
+   "seconds": 19.897,
+   "stopped": null,
+   "shareable": true,
+   "checks": 919,
+   "validity_calls": 919,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 11,
+   "seconds": 19.289,
+   "stopped": null,
+   "shareable": true,
+   "checks": 567,
+   "validity_calls": 567,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 12,
+   "seconds": 45.622,
+   "stopped": "limit: checks",
+   "shareable": true,
+   "checks": 1000,
+   "validity_calls": 1001,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 13,
+   "seconds": 11.483,
+   "stopped": null,
+   "shareable": true,
+   "checks": 215,
+   "validity_calls": 215,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 14,
+   "seconds": 24.889,
+   "stopped": null,
+   "shareable": true,
+   "checks": 590,
+   "validity_calls": 590,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 15,
+   "seconds": 40.177,
+   "stopped": "limit: checks",
+   "shareable": true,
+   "checks": 1000,
+   "validity_calls": 1001,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 16,
+   "seconds": 38.573,
+   "stopped": null,
+   "shareable": true,
+   "checks": 886,
+   "validity_calls": 886,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 17,
+   "seconds": 9.665,
+   "stopped": null,
+   "shareable": true,
+   "checks": 239,
+   "validity_calls": 239,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 18,
+   "seconds": 24.378,
+   "stopped": null,
+   "shareable": true,
+   "checks": 620,
+   "validity_calls": 620,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-expert",
+   "run": 19,
+   "seconds": 16.45,
+   "stopped": null,
+   "shareable": true,
+   "checks": 384,
+   "validity_calls": 384,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 27.189,
+   "stopped": null,
+   "shareable": true,
+   "checks": 461,
+   "validity_calls": 509,
+   "rows": [
+    13,
+    3
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 13.271,
+   "stopped": null,
+   "shareable": true,
+   "checks": 207,
+   "validity_calls": 241,
+   "rows": [
+    3,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 21.317,
+   "stopped": null,
+   "shareable": true,
+   "checks": 331,
+   "validity_calls": 394,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 9.913,
+   "stopped": null,
+   "shareable": true,
+   "checks": 247,
+   "validity_calls": 283,
+   "rows": [
+    3,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 10.203,
+   "stopped": null,
+   "shareable": true,
+   "checks": 339,
+   "validity_calls": 377,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 60.143,
+   "stopped": "limit: time",
+   "shareable": true,
+   "checks": 802,
+   "validity_calls": 1042,
+   "rows": [
+    5,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 22.584,
+   "stopped": null,
+   "shareable": true,
+   "checks": 370,
+   "validity_calls": 415,
+   "rows": [
+    5,
+    2
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 39.239,
+   "stopped": null,
+   "shareable": true,
+   "checks": 681,
+   "validity_calls": 760,
+   "rows": [
+    6,
+    2
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 58.345,
+   "stopped": null,
+   "shareable": true,
+   "checks": 884,
+   "validity_calls": 1104,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 27.603,
+   "stopped": null,
+   "shareable": true,
+   "checks": 439,
+   "validity_calls": 550,
+   "rows": [
+    4,
+    4
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 17.501,
+   "stopped": null,
+   "shareable": true,
+   "checks": 554,
+   "validity_calls": 660,
+   "rows": [
+    3,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 16.352,
+   "stopped": null,
+   "shareable": true,
+   "checks": 570,
+   "validity_calls": 742,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 22.05,
+   "stopped": null,
+   "shareable": true,
+   "checks": 488,
+   "validity_calls": 578,
+   "rows": [
+    7,
+    3
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 30.646,
+   "stopped": null,
+   "shareable": true,
+   "checks": 506,
+   "validity_calls": 580,
+   "rows": [
+    9,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 45.313,
+   "stopped": null,
+   "shareable": true,
+   "checks": 754,
+   "validity_calls": 864,
+   "rows": [
+    13,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 4.249,
+   "stopped": null,
+   "shareable": true,
+   "checks": 92,
+   "validity_calls": 98,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 42.041,
+   "stopped": null,
+   "shareable": true,
+   "checks": 777,
+   "validity_calls": 930,
+   "rows": [
+    16,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 24.929,
+   "stopped": null,
+   "shareable": true,
+   "checks": 474,
+   "validity_calls": 582,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 18.378,
+   "stopped": null,
+   "shareable": true,
+   "checks": 327,
+   "validity_calls": 350,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 17.13,
+   "stopped": null,
+   "shareable": true,
+   "checks": 308,
+   "validity_calls": 323,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 32.558,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     3,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    2,
+    2
+   ],
+   "checks": 79,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 196,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 27.104,
+   "stage": "blocking",
+   "attempts": 9,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 44,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 165,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 21.954,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     3,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    2,
+    2
+   ],
+   "checks": 185,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 182,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 15.933,
+   "stage": "blocking",
+   "attempts": 9,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 59,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 148,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 31.777,
+   "stage": "blocking",
+   "attempts": 9,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 53,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 189,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 36.809,
+   "stage": "blocking",
+   "attempts": 9,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 53,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 172,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 41.118,
+   "stage": "blocking",
+   "attempts": 11,
+   "public_values": {
+    "flat": [
+     1,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 63,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 161,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 31.141,
+   "stage": "blocking",
+   "attempts": 9,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 44,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 173,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 31.238,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     3,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    2,
+    2
+   ],
+   "checks": 163,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 162,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 29.925,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     3,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    2,
+    2
+   ],
+   "checks": 139,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 151,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 18.049,
+   "stage": "blocking",
+   "attempts": 11,
+   "public_values": {
+    "flat": [
+     1,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 58,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 167,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 14.777,
+   "stage": "blocking",
+   "attempts": 9,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 48,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 179,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 14.056,
+   "stage": "blocking",
+   "attempts": 11,
+   "public_values": {
+    "flat": [
+     1,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 56,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 155,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 28.23,
+   "stage": "blocking",
+   "attempts": 6,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     3,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    2,
+    2
+   ],
+   "checks": 173,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 188,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 31.31,
+   "stage": "blocking",
+   "attempts": 9,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 49,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 154,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 19.458,
+   "stage": "blocking",
+   "attempts": 9,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 43,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 44,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 24.043,
+   "stage": "blocking",
+   "attempts": 11,
+   "public_values": {
+    "flat": [
+     1,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 63,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 189,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 21.267,
+   "stage": "blocking",
+   "attempts": 9,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 73,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 149,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 22.506,
+   "stage": "blocking",
+   "attempts": 11,
+   "public_values": {
+    "flat": [
+     1,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 59,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 159,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "deliveries",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 23.577,
+   "stage": "blocking",
+   "attempts": 9,
+   "public_values": {
+    "flat": [
+     1,
+     2,
+     101
+    ]
+   },
+   "blocked": [
+    "flat"
+   ],
+   "rows": [
+    1,
+    2
+   ],
+   "checks": 69,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "refused": "budget-exhausted",
+    "blocked": [
+     "flat"
+    ],
+    "rows": [
+     2,
+     2
+    ],
+    "checks": 167,
+    "shareable": false
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 0,
+   "seconds": 5.718,
+   "stopped": null,
+   "shareable": true,
+   "checks": 154,
+   "validity_calls": 154,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 1,
+   "seconds": 4.719,
+   "stopped": null,
+   "shareable": true,
+   "checks": 58,
+   "validity_calls": 58,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 2,
+   "seconds": 7.352,
+   "stopped": null,
+   "shareable": true,
+   "checks": 101,
+   "validity_calls": 101,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 3,
+   "seconds": 8.159,
+   "stopped": null,
+   "shareable": true,
+   "checks": 131,
+   "validity_calls": 131,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 4,
+   "seconds": 8.687,
+   "stopped": null,
+   "shareable": true,
+   "checks": 141,
+   "validity_calls": 141,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 5,
+   "seconds": 5.931,
+   "stopped": null,
+   "shareable": true,
+   "checks": 112,
+   "validity_calls": 112,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 6,
+   "seconds": 12.247,
+   "stopped": null,
+   "shareable": true,
+   "checks": 183,
+   "validity_calls": 183,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 7,
+   "seconds": 7.104,
+   "stopped": null,
+   "shareable": true,
+   "checks": 116,
+   "validity_calls": 116,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 8,
+   "seconds": 3.98,
+   "stopped": null,
+   "shareable": true,
+   "checks": 70,
+   "validity_calls": 70,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 9,
+   "seconds": 8.866,
+   "stopped": null,
+   "shareable": true,
+   "checks": 124,
+   "validity_calls": 124,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 10,
+   "seconds": 8.291,
+   "stopped": null,
+   "shareable": true,
+   "checks": 119,
+   "validity_calls": 119,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 11,
+   "seconds": 8.565,
+   "stopped": null,
+   "shareable": true,
+   "checks": 151,
+   "validity_calls": 151,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 12,
+   "seconds": 2.903,
+   "stopped": null,
+   "shareable": true,
+   "checks": 62,
+   "validity_calls": 62,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 13,
+   "seconds": 5.259,
+   "stopped": null,
+   "shareable": true,
+   "checks": 104,
+   "validity_calls": 104,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 14,
+   "seconds": 3.821,
+   "stopped": null,
+   "shareable": true,
+   "checks": 69,
+   "validity_calls": 69,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 15,
+   "seconds": 1.334,
+   "stopped": null,
+   "shareable": true,
+   "checks": 31,
+   "validity_calls": 31,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 16,
+   "seconds": 2.916,
+   "stopped": null,
+   "shareable": true,
+   "checks": 56,
+   "validity_calls": 56,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 17,
+   "seconds": 5.54,
+   "stopped": null,
+   "shareable": true,
+   "checks": 121,
+   "validity_calls": 121,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 18,
+   "seconds": 6.453,
+   "stopped": null,
+   "shareable": true,
+   "checks": 114,
+   "validity_calls": 114,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-expert",
+   "run": 19,
+   "seconds": 4.351,
+   "stopped": null,
+   "shareable": true,
+   "checks": 69,
+   "validity_calls": 69,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 5.123,
+   "stopped": null,
+   "shareable": true,
+   "checks": 87,
+   "validity_calls": 233,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 1.9,
+   "stopped": null,
+   "shareable": true,
+   "checks": 36,
+   "validity_calls": 50,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 20.554,
+   "stopped": null,
+   "shareable": true,
+   "checks": 126,
+   "validity_calls": 587,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 13.811,
+   "stopped": null,
+   "shareable": true,
+   "checks": 86,
+   "validity_calls": 390,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 16.855,
+   "stopped": null,
+   "shareable": true,
+   "checks": 138,
+   "validity_calls": 512,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 10.285,
+   "stopped": null,
+   "shareable": true,
+   "checks": 89,
+   "validity_calls": 309,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 20.078,
+   "stopped": null,
+   "shareable": true,
+   "checks": 102,
+   "validity_calls": 554,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 7.126,
+   "stopped": null,
+   "shareable": true,
+   "checks": 84,
+   "validity_calls": 140,
+   "rows": [
+    3,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 11.07,
+   "stopped": null,
+   "shareable": true,
+   "checks": 89,
+   "validity_calls": 253,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 6.526,
+   "stopped": null,
+   "shareable": true,
+   "checks": 64,
+   "validity_calls": 133,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 2.848,
+   "stopped": null,
+   "shareable": true,
+   "checks": 46,
+   "validity_calls": 67,
+   "rows": [
+    2,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 7.204,
+   "stopped": null,
+   "shareable": true,
+   "checks": 70,
+   "validity_calls": 154,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 5.12,
+   "stopped": null,
+   "shareable": true,
+   "checks": 49,
+   "validity_calls": 76,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 7.637,
+   "stopped": null,
+   "shareable": true,
+   "checks": 65,
+   "validity_calls": 134,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 7.961,
+   "stopped": null,
+   "shareable": true,
+   "checks": 84,
+   "validity_calls": 132,
+   "rows": [
+    3,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 40.568,
+   "stopped": null,
+   "shareable": true,
+   "checks": 237,
+   "validity_calls": 1414,
+   "rows": [
+    3,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 4.732,
+   "stopped": null,
+   "shareable": true,
+   "checks": 65,
+   "validity_calls": 123,
+   "rows": [
+    2,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 13.479,
+   "stopped": null,
+   "shareable": true,
+   "checks": 104,
+   "validity_calls": 414,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 6.391,
+   "stopped": null,
+   "shareable": true,
+   "checks": 55,
+   "validity_calls": 114,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 4.25,
+   "stopped": null,
+   "shareable": true,
+   "checks": 56,
+   "validity_calls": 102,
+   "rows": [
+    1,
+    1
+   ]
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 2.56,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 29,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 30,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 2.864,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 33,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 2.543,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 31,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 2.323,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 30,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 2.583,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 31,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 4.965,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 33,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 4.214,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 33,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 31,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 4.393,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 34,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 34,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 4.284,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 30,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 4.191,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 29,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 29,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 4.613,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 34,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 3.879,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 34,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 30,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 4.2,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 32,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 3.562,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 31,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 31,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 5.15,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 30,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 3.343,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 29,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 32,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 3.716,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 30,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 30,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 3.95,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 34,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 30,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 3.761,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 32,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 32,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "checkouts",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 4.007,
+   "stage": "blocking",
+   "attempts": 14,
+   "public_values": {
+    "time": [
+     0,
+     86400
+    ]
+   },
+   "blocked": [
+    "time"
+   ],
+   "rows": [
+    1,
+    1
+   ],
+   "checks": 29,
+   "shareable": true,
+   "partial_passes_first_case": true,
+   "second_case": {
+    "stage": "blocking",
+    "attempts": 18,
+    "public_values": {
+     "time": [
+      0,
+      2592000
+     ]
+    },
+    "blocked": [
+     "time"
+    ],
+    "rows": [
+     1,
+     1
+    ],
+    "checks": 31,
+    "shareable": true
+   }
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 0,
+   "seconds": 2.619,
+   "stopped": null,
+   "shareable": true,
+   "checks": 31,
+   "validity_calls": 31,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 1,
+   "seconds": 2.423,
+   "stopped": null,
+   "shareable": true,
+   "checks": 47,
+   "validity_calls": 47,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 2,
+   "seconds": 2.313,
+   "stopped": null,
+   "shareable": true,
+   "checks": 41,
+   "validity_calls": 41,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 3,
+   "seconds": 2.207,
+   "stopped": null,
+   "shareable": true,
+   "checks": 44,
+   "validity_calls": 44,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 4,
+   "seconds": 3.981,
+   "stopped": null,
+   "shareable": true,
+   "checks": 69,
+   "validity_calls": 69,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 5,
+   "seconds": 6.338,
+   "stopped": null,
+   "shareable": true,
+   "checks": 110,
+   "validity_calls": 110,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 6,
+   "seconds": 7.442,
+   "stopped": null,
+   "shareable": true,
+   "checks": 111,
+   "validity_calls": 111,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 7,
+   "seconds": 3.656,
+   "stopped": null,
+   "shareable": true,
+   "checks": 51,
+   "validity_calls": 51,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 8,
+   "seconds": 3.782,
+   "stopped": null,
+   "shareable": true,
+   "checks": 47,
+   "validity_calls": 47,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 9,
+   "seconds": 7.101,
+   "stopped": null,
+   "shareable": true,
+   "checks": 96,
+   "validity_calls": 96,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 10,
+   "seconds": 3.033,
+   "stopped": null,
+   "shareable": true,
+   "checks": 40,
+   "validity_calls": 40,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 11,
+   "seconds": 8.891,
+   "stopped": null,
+   "shareable": true,
+   "checks": 102,
+   "validity_calls": 102,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 12,
+   "seconds": 8.846,
+   "stopped": null,
+   "shareable": true,
+   "checks": 108,
+   "validity_calls": 108,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 13,
+   "seconds": 6.468,
+   "stopped": null,
+   "shareable": true,
+   "checks": 107,
+   "validity_calls": 107,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 14,
+   "seconds": 3.612,
+   "stopped": null,
+   "shareable": true,
+   "checks": 58,
+   "validity_calls": 58,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 15,
+   "seconds": 2.286,
+   "stopped": null,
+   "shareable": true,
+   "checks": 38,
+   "validity_calls": 38,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 16,
+   "seconds": 2.035,
+   "stopped": null,
+   "shareable": true,
+   "checks": 30,
+   "validity_calls": 30,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 17,
+   "seconds": 2.017,
+   "stopped": null,
+   "shareable": true,
+   "checks": 38,
+   "validity_calls": 38,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 18,
+   "seconds": 3.094,
+   "stopped": null,
+   "shareable": true,
+   "checks": 51,
+   "validity_calls": 51,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-expert",
+   "run": 19,
+   "seconds": 7.541,
+   "stopped": null,
+   "shareable": true,
+   "checks": 145,
+   "validity_calls": 145,
+   "rows": [
+    1,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 13.42,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1,
+   "validity_calls": 560,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 13.004,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 12.708,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 12.618,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 12.1,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 11.115,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 20.744,
+   "stopped": null,
+   "shareable": true,
+   "checks": 55,
+   "validity_calls": 540,
+   "rows": [
+    11,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 14.901,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 7.858,
+   "stopped": null,
+   "shareable": true,
+   "checks": 32,
+   "validity_calls": 227,
+   "rows": [
+    2,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 16.98,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1,
+   "validity_calls": 560,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 15.421,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 15.385,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 13.461,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 13.63,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 12.724,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 9.885,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 9.37,
+   "stopped": null,
+   "shareable": true,
+   "checks": 38,
+   "validity_calls": 393,
+   "rows": [
+    3,
+    3
+   ]
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 12.623,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 12.25,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 11.822,
+   "stopped": "no valid input built",
+   "shareable": false,
+   "checks": 0,
+   "validity_calls": 459,
+   "rows": null
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 7.552,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 25,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 8.614,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 24,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 6.808,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 23,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 7.558,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 27,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 8.85,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 27,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 7.627,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 24,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 7.642,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 25,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 8.739,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 26,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 8.845,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 24,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 9.639,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 25,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 7.127,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 26,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 6.918,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 27,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 6.37,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 24,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 7.915,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 25,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 10.119,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 25,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 6.219,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 24,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 7.453,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 25,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 5.816,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 26,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 5.715,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 24,
+   "shareable": false
+  },
+  {
+   "problem": "parcels",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 5.888,
+   "refused": "budget-exhausted",
+   "blocked": [
+    "band",
+    "grams"
+   ],
+   "rows": [
+    1,
+    3
+   ],
+   "checks": 24,
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 0,
+   "seconds": 40.995,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 1,
+   "seconds": 42.872,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 2,
+   "seconds": 60.087,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 988,
+   "validity_calls": 988,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 3,
+   "seconds": 60.095,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 826,
+   "validity_calls": 826,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 4,
+   "seconds": 59.908,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 5,
+   "seconds": 47.612,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 6,
+   "seconds": 40.953,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 7,
+   "seconds": 33.599,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 8,
+   "seconds": 35.042,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 9,
+   "seconds": 26.052,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 10,
+   "seconds": 45.534,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 11,
+   "seconds": 46.041,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 12,
+   "seconds": 39.526,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 13,
+   "seconds": 41.311,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 14,
+   "seconds": 37.938,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 15,
+   "seconds": 33.946,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 16,
+   "seconds": 29.578,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 17,
+   "seconds": 25.886,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 18,
+   "seconds": 26.767,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-expert",
+   "run": 19,
+   "seconds": 25.525,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1000,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 0,
+   "seconds": 60.062,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 966,
+   "validity_calls": 1753,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 1,
+   "seconds": 60.007,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 922,
+   "validity_calls": 1579,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 2,
+   "seconds": 60.086,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 517,
+   "validity_calls": 912,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 3,
+   "seconds": 60.066,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 542,
+   "validity_calls": 1023,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 4,
+   "seconds": 60.037,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 901,
+   "validity_calls": 1602,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 5,
+   "seconds": 60.282,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 826,
+   "validity_calls": 1592,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 6,
+   "seconds": 52.758,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1848,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 7,
+   "seconds": 48.963,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1887,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 8,
+   "seconds": 35.985,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1693,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 9,
+   "seconds": 31.212,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1853,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 10,
+   "seconds": 60.047,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 977,
+   "validity_calls": 1678,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 11,
+   "seconds": 60.037,
+   "stopped": "limit: time",
+   "shareable": false,
+   "checks": 948,
+   "validity_calls": 1652,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 12,
+   "seconds": 59.388,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1808,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 13,
+   "seconds": 56.291,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1840,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 14,
+   "seconds": 54.821,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1873,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 15,
+   "seconds": 48.43,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1923,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 16,
+   "seconds": 41.114,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1940,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 17,
+   "seconds": 35.08,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1781,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 18,
+   "seconds": 31.229,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1705,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "H-vocab",
+   "run": 19,
+   "seconds": 28.723,
+   "stopped": null,
+   "shareable": false,
+   "checks": 1000,
+   "validity_calls": 1813,
+   "rows": null
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 0,
+   "seconds": 0.304,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 1,
+   "seconds": 0.213,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 2,
+   "seconds": 0.13,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 3,
+   "seconds": 0.175,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 4,
+   "seconds": 0.203,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 5,
+   "seconds": 0.038,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 6,
+   "seconds": 0.062,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 7,
+   "seconds": 0.035,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 8,
+   "seconds": 0.053,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 9,
+   "seconds": 0.037,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 10,
+   "seconds": 0.206,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 11,
+   "seconds": 0.185,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 12,
+   "seconds": 0.24,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 13,
+   "seconds": 0.289,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 14,
+   "seconds": 0.248,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 15,
+   "seconds": 0.253,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 16,
+   "seconds": 0.334,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 17,
+   "seconds": 0.196,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 18,
+   "seconds": 0.192,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  },
+  {
+   "problem": "expenses",
+   "approach": "RowWitness",
+   "run": 19,
+   "seconds": 0.291,
+   "stopped": "refused: passing-input",
+   "shareable": false
+  }
+ ]
+}

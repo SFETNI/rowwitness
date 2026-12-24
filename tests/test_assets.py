@@ -39,11 +39,12 @@ class ReadmeTests(unittest.TestCase):
         self.assertLessEqual(set(re.findall(r'href="#([^"]+)"', self.text)), headings)
 
     def test_python_example_runs(self):
-        example = re.search(r"```python\n(.*?)```", self.text, re.S)[1]
+        example = "\n".join(re.findall(r"```python\n(.*?)```", self.text, re.S))
         done = subprocess.run([sys.executable, "-B", "-c", example], cwd=ROOT,
                               capture_output=True, text=True, timeout=60)
         self.assertEqual(done.returncode, 0, done.stderr)
         self.assertTrue(done.stdout.startswith("order-dropped"))
+        self.assertTrue(done.stdout.rstrip().endswith("{'status': ['PREPAID']}"))
 
 
 if __name__ == "__main__":
