@@ -219,6 +219,8 @@ fixed `test_regression.py`, and a short README.
   the smallest possible case, and the same label does not prove the same cause.
 - Two repeated runs catch some unstable checks, not all of them.
 - Cases found on invented data are not evidence about real bugs or real AI repairs.
+- **Few public bug reports fit.** We screened 60 reports about pandas merges, and [5 fit](docs/real-bugs-results.md).
+  Most of the others involve one table or no pandas at all, and 46 of the 60 already had a small example.
 - Callbacks run as ordinary Python in your process. There is no sandbox.
 
 <details>
@@ -231,6 +233,7 @@ fixed `test_regression.py`, and a short README.
 | `templates/sales_regression.py` | The fixed test copied into a sales export |
 | `tests/` | Tests for the code, the benchmark problems and this page |
 | `benchmark/`, `docs/` | The comparisons with Hypothesis: problems, raw records, plans and reports |
+| `trial/` | The screening of 60 real bug reports |
 | `tools/make_assets.py`, `assets/` | Draws the animations and the comparison from real runs |
 | `demo.py`, `joins.py`, `replay.py`, `test_reprotable.py`, `examples/` | The original ReproTable prototype, unchanged. The sales example reuses its generator, reference check and joins. |
 
