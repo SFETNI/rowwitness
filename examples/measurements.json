@@ -1,0 +1,35 @@
+{
+  "input": {
+    "sales": 100000,
+    "prices": 50001
+  },
+  "full_results": {
+    "plain_join": "duplicate-ticket",
+    "keep_latest": "future-price",
+    "by_sale_time": "pass"
+  },
+  "cases": [
+    {
+      "failure": "duplicate-ticket",
+      "reduction_checks": 29,
+      "sales": 1,
+      "prices": 2,
+      "results": {
+        "plain_join": "duplicate-ticket",
+        "keep_latest": "pass",
+        "by_sale_time": "pass"
+      }
+    },
+    {
+      "failure": "future-price",
+      "reduction_checks": 30,
+      "sales": 1,
+      "prices": 2,
+      "results": {
+        "plain_join": "duplicate-ticket",
+        "keep_latest": "future-price",
+        "by_sale_time": "pass"
+      }
+    }
+  ]
+}

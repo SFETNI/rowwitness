@@ -1,0 +1,2 @@
+# Keep line endings identical everywhere, so benchmark/frozen.sha256 stays valid.
+* text=auto eol=lf

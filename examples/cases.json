@@ -1,0 +1,62 @@
+[
+  {
+    "sales": [
+      {
+        "ticket": 1,
+        "sku": "item_0",
+        "sold_at": 3
+      }
+    ],
+    "prices": [
+      {
+        "sku": "item_0",
+        "valid_from": 1,
+        "price": 10
+      },
+      {
+        "sku": "item_0",
+        "valid_from": 2,
+        "price": 20
+      }
+    ],
+    "expected": [
+      {
+        "ticket": 1,
+        "sku": "item_0",
+        "sold_at": 3,
+        "valid_from": 2,
+        "price": 20
+      }
+    ]
+  },
+  {
+    "sales": [
+      {
+        "ticket": 1,
+        "sku": "item_0",
+        "sold_at": 2
+      }
+    ],
+    "prices": [
+      {
+        "sku": "item_0",
+        "valid_from": 1,
+        "price": 10
+      },
+      {
+        "sku": "item_0",
+        "valid_from": 3,
+        "price": 20
+      }
+    ],
+    "expected": [
+      {
+        "ticket": 1,
+        "sku": "item_0",
+        "sold_at": 2,
+        "valid_from": 1,
+        "price": 10
+      }
+    ]
+  }
+]

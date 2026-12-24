@@ -1,0 +1,468 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img" aria-labelledby="t d"><title id="t">RowWitness: two bugs, each reduced to three rows</title><desc id="d">A failing join over 150,001 rows is reduced to a three-row case. A repair passes that case but uses a future price on the full data, which is reduced to a second case. A time-aware join passes both cases and the full data.</desc><style>@keyframes k0{0.000%{opacity:1}8.000%{opacity:1}9.000%{opacity:0.0}100.000%{opacity:0.0}}.k0{opacity:0.0;animation:k0 20s linear infinite}@keyframes k1{0.000%{opacity:0.0}8.000%{opacity:0.0}9.000%{opacity:1}23.500%{opacity:1}24.500%{opacity:0.0}100.000%{opacity:0.0}}.k1{opacity:0.0;animation:k1 20s linear infinite}@keyframes k2{0.000%{opacity:0.0}23.500%{opacity:0.0}24.500%{opacity:1}31.000%{opacity:1}32.000%{opacity:0.0}100.000%{opacity:0.0}}.k2{opacity:0.0;animation:k2 20s linear infinite}@keyframes k3{0.000%{opacity:0.0}31.000%{opacity:0.0}32.000%{opacity:1}40.000%{opacity:1}41.000%{opacity:0.0}100.000%{opacity:0.0}}.k3{opacity:0.0;animation:k3 20s linear infinite}@keyframes k4{0.000%{opacity:0.0}40.000%{opacity:0.0}41.000%{opacity:1}48.000%{opacity:1}49.000%{opacity:0.0}100.000%{opacity:0.0}}.k4{opacity:0.0;animation:k4 20s linear infinite}@keyframes k5{0.000%{opacity:0.0}48.000%{opacity:0.0}49.000%{opacity:1}63.500%{opacity:1}64.500%{opacity:0.0}100.000%{opacity:0.0}}.k5{opacity:0.0;animation:k5 20s linear infinite}@keyframes k6{0.000%{opacity:0.0}63.500%{opacity:0.0}64.500%{opacity:1}72.000%{opacity:1}73.000%{opacity:0.0}100.000%{opacity:0.0}}.k6{opacity:0.0;animation:k6 20s linear infinite}@keyframes k7{0.000%{opacity:0.0}72.000%{opacity:0.0}73.000%{opacity:1}100.000%{opacity:1}}.k7{opacity:1;animation:k7 20s linear infinite}@keyframes k8{0.000%{opacity:1}10.647%{opacity:1}11.647%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}48.882%{opacity:1}49.882%{opacity:0.13}100.000%{opacity:0.13}}.k8{opacity:0.13;animation:k8 20s linear infinite}@keyframes k9{0.000%{opacity:1}12.412%{opacity:1}13.412%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}48.882%{opacity:1}49.882%{opacity:0.13}100.000%{opacity:0.13}}.k9{opacity:0.13;animation:k9 20s linear infinite}@keyframes k10{0.000%{opacity:1}14.176%{opacity:1}15.176%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}48.882%{opacity:1}49.882%{opacity:0.13}100.000%{opacity:0.13}}.k10{opacity:0.13;animation:k10 20s linear infinite}@keyframes k11{0.000%{opacity:1}40.000%{opacity:1}41.000%{opacity:1}48.882%{opacity:1}49.882%{opacity:0.13}100.000%{opacity:0.13}}.k11{opacity:0.13;animation:k11 20s linear infinite}@keyframes k12{0.000%{opacity:1}22.118%{opacity:1}23.118%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}48.882%{opacity:1}49.882%{opacity:0.13}100.000%{opacity:0.13}}.k12{opacity:0.13;animation:k12 20s linear infinite}@keyframes k13{0.000%{opacity:1}15.059%{opacity:1}16.059%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}48.882%{opacity:1}49.882%{opacity:0.13}100.000%{opacity:0.13}}.k13{opacity:0.13;animation:k13 20s linear infinite}@keyframes k14{0.000%{opacity:1}13.294%{opacity:1}14.294%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}48.882%{opacity:1}49.882%{opacity:0.13}100.000%{opacity:0.13}}.k14{opacity:0.13;animation:k14 20s linear infinite}@keyframes k15{0.000%{opacity:1}11.529%{opacity:1}12.529%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}48.882%{opacity:1}49.882%{opacity:0.13}100.000%{opacity:0.13}}.k15{opacity:0.13;animation:k15 20s linear infinite}@keyframes k16{0.000%{opacity:1}9.765%{opacity:1}10.765%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}48.882%{opacity:1}49.882%{opacity:0.13}100.000%{opacity:0.13}}.k16{opacity:0.13;animation:k16 20s linear infinite}@keyframes k17{0.000%{opacity:1}8.882%{opacity:1}9.882%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}50.647%{opacity:1}51.647%{opacity:0.13}100.000%{opacity:0.13}}.k17{opacity:0.13;animation:k17 20s linear infinite}@keyframes k18{0.000%{opacity:1}8.882%{opacity:1}9.882%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}52.412%{opacity:1}53.412%{opacity:0.13}100.000%{opacity:0.13}}.k18{opacity:0.13;animation:k18 20s linear infinite}@keyframes k19{0.000%{opacity:1}8.882%{opacity:1}9.882%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}54.176%{opacity:1}55.176%{opacity:0.13}100.000%{opacity:0.13}}.k19{opacity:0.13;animation:k19 20s linear infinite}@keyframes k20{0.000%{opacity:1}8.882%{opacity:1}9.882%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}100.000%{opacity:1}}.k20{opacity:1;animation:k20 20s linear infinite}@keyframes k21{0.000%{opacity:1}8.882%{opacity:1}9.882%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}62.118%{opacity:1}63.118%{opacity:0.13}100.000%{opacity:0.13}}.k21{opacity:0.13;animation:k21 20s linear infinite}@keyframes k22{0.000%{opacity:1}8.882%{opacity:1}9.882%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}55.059%{opacity:1}56.059%{opacity:0.13}100.000%{opacity:0.13}}.k22{opacity:0.13;animation:k22 20s linear infinite}@keyframes k23{0.000%{opacity:1}8.882%{opacity:1}9.882%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}53.294%{opacity:1}54.294%{opacity:0.13}100.000%{opacity:0.13}}.k23{opacity:0.13;animation:k23 20s linear infinite}@keyframes k24{0.000%{opacity:1}8.882%{opacity:1}9.882%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}51.529%{opacity:1}52.529%{opacity:0.13}100.000%{opacity:0.13}}.k24{opacity:0.13;animation:k24 20s linear infinite}@keyframes k25{0.000%{opacity:1}8.882%{opacity:1}9.882%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}49.765%{opacity:1}50.765%{opacity:0.13}100.000%{opacity:0.13}}.k25{opacity:0.13;animation:k25 20s linear infinite}@keyframes k26{0.000%{opacity:1}10.647%{opacity:1}11.647%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}50.647%{opacity:1}51.647%{opacity:0.13}100.000%{opacity:0.13}}.k26{opacity:0.13;animation:k26 20s linear infinite}@keyframes k27{0.000%{opacity:1}12.412%{opacity:1}13.412%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}52.412%{opacity:1}53.412%{opacity:0.13}100.000%{opacity:0.13}}.k27{opacity:0.13;animation:k27 20s linear infinite}@keyframes k28{0.000%{opacity:1}14.176%{opacity:1}15.176%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}54.176%{opacity:1}55.176%{opacity:0.13}100.000%{opacity:0.13}}.k28{opacity:0.13;animation:k28 20s linear infinite}@keyframes k29{0.000%{opacity:1}40.000%{opacity:1}41.000%{opacity:1}100.000%{opacity:1}}.k29{opacity:1;animation:k29 20s linear infinite}@keyframes k30{0.000%{opacity:1}22.118%{opacity:1}23.118%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}62.118%{opacity:1}63.118%{opacity:0.13}100.000%{opacity:0.13}}.k30{opacity:0.13;animation:k30 20s linear infinite}@keyframes k31{0.000%{opacity:1}15.059%{opacity:1}16.059%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}55.059%{opacity:1}56.059%{opacity:0.13}100.000%{opacity:0.13}}.k31{opacity:0.13;animation:k31 20s linear infinite}@keyframes k32{0.000%{opacity:1}13.294%{opacity:1}14.294%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}53.294%{opacity:1}54.294%{opacity:0.13}100.000%{opacity:0.13}}.k32{opacity:0.13;animation:k32 20s linear infinite}@keyframes k33{0.000%{opacity:1}11.529%{opacity:1}12.529%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}51.529%{opacity:1}52.529%{opacity:0.13}100.000%{opacity:0.13}}.k33{opacity:0.13;animation:k33 20s linear infinite}@keyframes k34{0.000%{opacity:1}9.765%{opacity:1}10.765%{opacity:0.13}40.000%{opacity:0.13}41.000%{opacity:1}49.765%{opacity:1}50.765%{opacity:0.13}100.000%{opacity:0.13}}.k34{opacity:0.13;animation:k34 20s linear infinite}@keyframes k35{0.000%{opacity:1}8.882%{opacity:1}8.932%{opacity:0.0}100.000%{opacity:0.0}}.k35{opacity:0.0;animation:k35 20s linear infinite}@keyframes k36{0.000%{opacity:0.0}8.882%{opacity:0.0}8.932%{opacity:1}9.765%{opacity:1}9.815%{opacity:0.0}100.000%{opacity:0.0}}.k36{opacity:0.0;animation:k36 20s linear infinite}@keyframes k37{0.000%{opacity:0.0}9.765%{opacity:0.0}9.815%{opacity:1}10.647%{opacity:1}10.697%{opacity:0.0}100.000%{opacity:0.0}}.k37{opacity:0.0;animation:k37 20s linear infinite}@keyframes k38{0.000%{opacity:0.0}10.647%{opacity:0.0}10.697%{opacity:1}11.529%{opacity:1}11.579%{opacity:0.0}100.000%{opacity:0.0}}.k38{opacity:0.0;animation:k38 20s linear infinite}@keyframes k39{0.000%{opacity:0.0}11.529%{opacity:0.0}11.579%{opacity:1}12.412%{opacity:1}12.462%{opacity:0.0}100.000%{opacity:0.0}}.k39{opacity:0.0;animation:k39 20s linear infinite}@keyframes k40{0.000%{opacity:0.0}12.412%{opacity:0.0}12.462%{opacity:1}13.294%{opacity:1}13.344%{opacity:0.0}100.000%{opacity:0.0}}.k40{opacity:0.0;animation:k40 20s linear infinite}@keyframes k41{0.000%{opacity:0.0}13.294%{opacity:0.0}13.344%{opacity:1}14.176%{opacity:1}14.226%{opacity:0.0}100.000%{opacity:0.0}}.k41{opacity:0.0;animation:k41 20s linear infinite}@keyframes k42{0.000%{opacity:0.0}14.176%{opacity:0.0}14.226%{opacity:1}15.059%{opacity:1}15.109%{opacity:0.0}100.000%{opacity:0.0}}.k42{opacity:0.0;animation:k42 20s linear infinite}@keyframes k43{0.000%{opacity:0.0}15.059%{opacity:0.0}15.109%{opacity:1}15.941%{opacity:1}15.991%{opacity:0.0}100.000%{opacity:0.0}}.k43{opacity:0.0;animation:k43 20s linear infinite}@keyframes k44{0.000%{opacity:0.0}15.941%{opacity:0.0}15.991%{opacity:1}16.824%{opacity:1}16.874%{opacity:0.0}100.000%{opacity:0.0}}.k44{opacity:0.0;animation:k44 20s linear infinite}@keyframes k45{0.000%{opacity:0.0}16.824%{opacity:0.0}16.874%{opacity:1}17.706%{opacity:1}17.756%{opacity:0.0}100.000%{opacity:0.0}}.k45{opacity:0.0;animation:k45 20s linear infinite}@keyframes k46{0.000%{opacity:0.0}17.706%{opacity:0.0}17.756%{opacity:1}18.588%{opacity:1}18.638%{opacity:0.0}100.000%{opacity:0.0}}.k46{opacity:0.0;animation:k46 20s linear infinite}@keyframes k47{0.000%{opacity:0.0}18.588%{opacity:0.0}18.638%{opacity:1}19.471%{opacity:1}19.521%{opacity:0.0}100.000%{opacity:0.0}}.k47{opacity:0.0;animation:k47 20s linear infinite}@keyframes k48{0.000%{opacity:0.0}19.471%{opacity:0.0}19.521%{opacity:1}20.353%{opacity:1}20.403%{opacity:0.0}100.000%{opacity:0.0}}.k48{opacity:0.0;animation:k48 20s linear infinite}@keyframes k49{0.000%{opacity:0.0}20.353%{opacity:0.0}20.403%{opacity:1}21.235%{opacity:1}21.285%{opacity:0.0}100.000%{opacity:0.0}}.k49{opacity:0.0;animation:k49 20s linear infinite}@keyframes k50{0.000%{opacity:0.0}21.235%{opacity:0.0}21.285%{opacity:1}22.118%{opacity:1}22.168%{opacity:0.0}100.000%{opacity:0.0}}.k50{opacity:0.0;animation:k50 20s linear infinite}@keyframes k51{0.000%{opacity:0.0}22.118%{opacity:0.0}22.168%{opacity:1}23.000%{opacity:1}23.050%{opacity:0.0}100.000%{opacity:0.0}}.k51{opacity:0.0;animation:k51 20s linear infinite}@keyframes k52{0.000%{opacity:0.0}23.000%{opacity:0.0}23.050%{opacity:1}40.000%{opacity:1}40.050%{opacity:0.0}100.000%{opacity:0.0}}.k52{opacity:0.0;animation:k52 20s linear infinite}@keyframes k53{0.000%{opacity:0.0}40.000%{opacity:0.0}40.050%{opacity:1}48.882%{opacity:1}48.932%{opacity:0.0}100.000%{opacity:0.0}}.k53{opacity:0.0;animation:k53 20s linear infinite}@keyframes k54{0.000%{opacity:0.0}48.882%{opacity:0.0}48.932%{opacity:1}49.765%{opacity:1}49.815%{opacity:0.0}100.000%{opacity:0.0}}.k54{opacity:0.0;animation:k54 20s linear infinite}@keyframes k55{0.000%{opacity:0.0}49.765%{opacity:0.0}49.815%{opacity:1}50.647%{opacity:1}50.697%{opacity:0.0}100.000%{opacity:0.0}}.k55{opacity:0.0;animation:k55 20s linear infinite}@keyframes k56{0.000%{opacity:0.0}50.647%{opacity:0.0}50.697%{opacity:1}51.529%{opacity:1}51.579%{opacity:0.0}100.000%{opacity:0.0}}.k56{opacity:0.0;animation:k56 20s linear infinite}@keyframes k57{0.000%{opacity:0.0}51.529%{opacity:0.0}51.579%{opacity:1}52.412%{opacity:1}52.462%{opacity:0.0}100.000%{opacity:0.0}}.k57{opacity:0.0;animation:k57 20s linear infinite}@keyframes k58{0.000%{opacity:0.0}52.412%{opacity:0.0}52.462%{opacity:1}53.294%{opacity:1}53.344%{opacity:0.0}100.000%{opacity:0.0}}.k58{opacity:0.0;animation:k58 20s linear infinite}@keyframes k59{0.000%{opacity:0.0}53.294%{opacity:0.0}53.344%{opacity:1}54.176%{opacity:1}54.226%{opacity:0.0}100.000%{opacity:0.0}}.k59{opacity:0.0;animation:k59 20s linear infinite}@keyframes k60{0.000%{opacity:0.0}54.176%{opacity:0.0}54.226%{opacity:1}55.059%{opacity:1}55.109%{opacity:0.0}100.000%{opacity:0.0}}.k60{opacity:0.0;animation:k60 20s linear infinite}@keyframes k61{0.000%{opacity:0.0}55.059%{opacity:0.0}55.109%{opacity:1}55.941%{opacity:1}55.991%{opacity:0.0}100.000%{opacity:0.0}}.k61{opacity:0.0;animation:k61 20s linear infinite}@keyframes k62{0.000%{opacity:0.0}55.941%{opacity:0.0}55.991%{opacity:1}56.824%{opacity:1}56.874%{opacity:0.0}100.000%{opacity:0.0}}.k62{opacity:0.0;animation:k62 20s linear infinite}@keyframes k63{0.000%{opacity:0.0}56.824%{opacity:0.0}56.874%{opacity:1}57.706%{opacity:1}57.756%{opacity:0.0}100.000%{opacity:0.0}}.k63{opacity:0.0;animation:k63 20s linear infinite}@keyframes k64{0.000%{opacity:0.0}57.706%{opacity:0.0}57.756%{opacity:1}58.588%{opacity:1}58.638%{opacity:0.0}100.000%{opacity:0.0}}.k64{opacity:0.0;animation:k64 20s linear infinite}@keyframes k65{0.000%{opacity:0.0}58.588%{opacity:0.0}58.638%{opacity:1}59.471%{opacity:1}59.521%{opacity:0.0}100.000%{opacity:0.0}}.k65{opacity:0.0;animation:k65 20s linear infinite}@keyframes k66{0.000%{opacity:0.0}59.471%{opacity:0.0}59.521%{opacity:1}60.353%{opacity:1}60.403%{opacity:0.0}100.000%{opacity:0.0}}.k66{opacity:0.0;animation:k66 20s linear infinite}@keyframes k67{0.000%{opacity:0.0}60.353%{opacity:0.0}60.403%{opacity:1}61.235%{opacity:1}61.285%{opacity:0.0}100.000%{opacity:0.0}}.k67{opacity:0.0;animation:k67 20s linear infinite}@keyframes k68{0.000%{opacity:0.0}61.235%{opacity:0.0}61.285%{opacity:1}62.118%{opacity:1}62.168%{opacity:0.0}100.000%{opacity:0.0}}.k68{opacity:0.0;animation:k68 20s linear infinite}@keyframes k69{0.000%{opacity:0.0}62.118%{opacity:0.0}62.168%{opacity:1}63.000%{opacity:1}63.050%{opacity:0.0}100.000%{opacity:0.0}}.k69{opacity:0.0;animation:k69 20s linear infinite}@keyframes k70{0.000%{opacity:0.0}63.000%{opacity:0.0}63.050%{opacity:1}100.000%{opacity:1}}.k70{opacity:1;animation:k70 20s linear infinite}@keyframes k71{0.000%{opacity:0.0}23.500%{opacity:0.0}24.500%{opacity:1}100.000%{opacity:1}}.k71{opacity:1;animation:k71 20s linear infinite}@keyframes k72{0.000%{opacity:0.0}63.500%{opacity:0.0}64.500%{opacity:1}100.000%{opacity:1}}.k72{opacity:1;animation:k72 20s linear infinite}@keyframes k73{0.000%{opacity:0.0}24.500%{opacity:0.0}25.500%{opacity:1}100.000%{opacity:1}}.k73{opacity:1;animation:k73 20s linear infinite}@keyframes k74{0.000%{opacity:0.0}64.500%{opacity:0.0}65.500%{opacity:1}100.000%{opacity:1}}.k74{opacity:1;animation:k74 20s linear infinite}@keyframes k75{0.000%{opacity:0.0}3.000%{opacity:0.0}4.000%{opacity:1}100.000%{opacity:1}}.k75{opacity:1;animation:k75 20s linear infinite}@keyframes k76{0.000%{opacity:0.0}33.000%{opacity:0.0}34.000%{opacity:1}100.000%{opacity:1}}.k76{opacity:1;animation:k76 20s linear infinite}@keyframes k77{0.000%{opacity:0.0}66.500%{opacity:0.0}67.500%{opacity:1}100.000%{opacity:1}}.k77{opacity:1;animation:k77 20s linear infinite}@keyframes k78{0.000%{opacity:0.0}41.500%{opacity:0.0}42.500%{opacity:1}100.000%{opacity:1}}.k78{opacity:1;animation:k78 20s linear infinite}@keyframes k79{0.000%{opacity:0.0}74.000%{opacity:0.0}75.000%{opacity:1}100.000%{opacity:1}}.k79{opacity:1;animation:k79 20s linear infinite}@keyframes k80{0.000%{opacity:0.0}76.500%{opacity:0.0}77.500%{opacity:1}100.000%{opacity:1}}.k80{opacity:1;animation:k80 20s linear infinite}@keyframes k81{0.000%{opacity:0.0}79.000%{opacity:0.0}80.000%{opacity:1}100.000%{opacity:1}}.k81{opacity:1;animation:k81 20s linear infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="959" height="449" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<text x="32" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1f2328" class="k0">A join over 150,001 rows duplicates sales.</text>
+<text x="32" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1f2328" class="k1">Delete rows for as long as the same failure survives.</text>
+<text x="32" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1f2328" class="k2">Case A: the bug in 3 rows.</text>
+<text x="32" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1f2328" class="k3">A plausible repair passes case A …</text>
+<text x="32" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1f2328" class="k4">… and still uses tomorrow’s price on the full data.</text>
+<text x="32" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1f2328" class="k5">Reduce that new failure too.</text>
+<text x="32" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1f2328" class="k6">Case B: the failed repair in 3 rows.</text>
+<text x="32" y="46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#1f2328" class="k7">A time-aware join passes both cases and the full data.</text>
+<text x="32" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#1f2328" class="">Your data stays local</text>
+<circle cx="38" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="49" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="60" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="71" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="82" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="93" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="104" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="115" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="126" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="137" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="148" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="159" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="170" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="181" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="192" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="203" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="214" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="225" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="236" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="247" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="258" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="269" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="280" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="291" cy="114" r="4" fill="#0072b2" class="k8"/>
+<circle cx="38" cy="125" r="4" fill="#0072b2" class="k8"/>
+<circle cx="49" cy="125" r="4" fill="#0072b2" class="k8"/>
+<circle cx="60" cy="125" r="4" fill="#0072b2" class="k8"/>
+<circle cx="71" cy="125" r="4" fill="#0072b2" class="k8"/>
+<circle cx="82" cy="125" r="4" fill="#0072b2" class="k8"/>
+<circle cx="93" cy="125" r="4" fill="#0072b2" class="k8"/>
+<circle cx="104" cy="125" r="4" fill="#0072b2" class="k9"/>
+<circle cx="115" cy="125" r="4" fill="#0072b2" class="k9"/>
+<circle cx="126" cy="125" r="4" fill="#0072b2" class="k9"/>
+<circle cx="137" cy="125" r="4" fill="#0072b2" class="k9"/>
+<circle cx="148" cy="125" r="4" fill="#0072b2" class="k9"/>
+<circle cx="159" cy="125" r="4" fill="#0072b2" class="k9"/>
+<circle cx="170" cy="125" r="4" fill="#0072b2" class="k9"/>
+<circle cx="181" cy="125" r="4" fill="#0072b2" class="k10"/>
+<circle cx="192" cy="125" r="4" fill="#0072b2" class="k10"/>
+<circle cx="203" cy="125" r="4" fill="#0072b2" class="k11"/>
+<circle cx="214" cy="125" r="4" fill="#0072b2" class="k12"/>
+<circle cx="225" cy="125" r="4" fill="#0072b2" class="k13"/>
+<circle cx="236" cy="125" r="4" fill="#0072b2" class="k14"/>
+<circle cx="247" cy="125" r="4" fill="#0072b2" class="k14"/>
+<circle cx="258" cy="125" r="4" fill="#0072b2" class="k14"/>
+<circle cx="269" cy="125" r="4" fill="#0072b2" class="k15"/>
+<circle cx="280" cy="125" r="4" fill="#0072b2" class="k15"/>
+<circle cx="291" cy="125" r="4" fill="#0072b2" class="k15"/>
+<circle cx="38" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="49" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="60" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="71" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="82" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="93" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="104" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="115" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="126" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="137" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="148" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="159" cy="136" r="4" fill="#0072b2" class="k15"/>
+<circle cx="170" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="181" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="192" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="203" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="214" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="225" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="236" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="247" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="258" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="269" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="280" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="291" cy="136" r="4" fill="#0072b2" class="k16"/>
+<circle cx="38" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="49" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="60" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="71" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="82" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="93" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="104" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="115" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="126" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="137" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="148" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="159" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="170" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="181" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="192" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="203" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="214" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="225" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="236" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="247" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="258" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="269" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="280" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="291" cy="147" r="4" fill="#0072b2" class="k16"/>
+<circle cx="38" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="49" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="60" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="71" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="82" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="93" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="104" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="115" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="126" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="137" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="148" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="159" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="170" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="181" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="192" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="203" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="214" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="225" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="236" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="247" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="258" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="269" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="280" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="291" cy="158" r="4" fill="#0072b2" class="k16"/>
+<circle cx="38" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="49" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="60" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="71" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="82" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="93" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="104" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="115" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="126" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="137" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="148" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="159" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="170" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="181" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="192" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="203" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="214" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="225" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="236" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="247" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="258" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="269" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="280" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="291" cy="169" r="4" fill="#0072b2" class="k17"/>
+<circle cx="38" cy="180" r="4" fill="#0072b2" class="k17"/>
+<circle cx="49" cy="180" r="4" fill="#0072b2" class="k17"/>
+<circle cx="60" cy="180" r="4" fill="#0072b2" class="k17"/>
+<circle cx="71" cy="180" r="4" fill="#0072b2" class="k17"/>
+<circle cx="82" cy="180" r="4" fill="#0072b2" class="k17"/>
+<circle cx="93" cy="180" r="4" fill="#0072b2" class="k17"/>
+<circle cx="104" cy="180" r="4" fill="#0072b2" class="k18"/>
+<circle cx="115" cy="180" r="4" fill="#0072b2" class="k18"/>
+<circle cx="126" cy="180" r="4" fill="#0072b2" class="k18"/>
+<circle cx="137" cy="180" r="4" fill="#0072b2" class="k18"/>
+<circle cx="148" cy="180" r="4" fill="#0072b2" class="k18"/>
+<circle cx="159" cy="180" r="4" fill="#0072b2" class="k18"/>
+<circle cx="170" cy="180" r="4" fill="#0072b2" class="k18"/>
+<circle cx="181" cy="180" r="4" fill="#0072b2" class="k19"/>
+<circle cx="192" cy="180" r="4" fill="#0072b2" class="k19"/>
+<circle cx="203" cy="180" r="4" fill="#0072b2" class="k20"/>
+<circle cx="214" cy="180" r="4" fill="#0072b2" class="k21"/>
+<circle cx="225" cy="180" r="4" fill="#0072b2" class="k22"/>
+<circle cx="236" cy="180" r="4" fill="#0072b2" class="k23"/>
+<circle cx="247" cy="180" r="4" fill="#0072b2" class="k23"/>
+<circle cx="258" cy="180" r="4" fill="#0072b2" class="k23"/>
+<circle cx="269" cy="180" r="4" fill="#0072b2" class="k24"/>
+<circle cx="280" cy="180" r="4" fill="#0072b2" class="k24"/>
+<circle cx="291" cy="180" r="4" fill="#0072b2" class="k24"/>
+<circle cx="38" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="49" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="60" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="71" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="82" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="93" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="104" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="115" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="126" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="137" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="148" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="159" cy="191" r="4" fill="#0072b2" class="k24"/>
+<circle cx="170" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="181" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="192" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="203" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="214" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="225" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="236" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="247" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="258" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="269" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="280" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="291" cy="191" r="4" fill="#0072b2" class="k25"/>
+<circle cx="38" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="49" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="60" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="71" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="82" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="93" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="104" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="115" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="126" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="137" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="148" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="159" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="170" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="181" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="192" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="203" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="214" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="225" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="236" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="247" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="258" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="269" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="280" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="291" cy="202" r="4" fill="#0072b2" class="k25"/>
+<circle cx="38" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="49" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="60" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="71" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="82" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="93" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="104" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="115" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="126" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="137" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="148" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="159" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="170" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="181" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="192" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="203" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="214" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="225" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="236" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="247" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="258" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="269" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="280" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="291" cy="213" r="4" fill="#0072b2" class="k25"/>
+<circle cx="38" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="49" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="60" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="71" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="82" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="93" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="104" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="115" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="126" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="137" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="148" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="159" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="170" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="181" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="192" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="203" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="214" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="225" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="236" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="247" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="258" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="269" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="280" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="291" cy="224" r="4" fill="#e69f00" class="k26"/>
+<circle cx="38" cy="235" r="4" fill="#e69f00" class="k26"/>
+<circle cx="49" cy="235" r="4" fill="#e69f00" class="k26"/>
+<circle cx="60" cy="235" r="4" fill="#e69f00" class="k26"/>
+<circle cx="71" cy="235" r="4" fill="#e69f00" class="k26"/>
+<circle cx="82" cy="235" r="4" fill="#e69f00" class="k26"/>
+<circle cx="93" cy="235" r="4" fill="#e69f00" class="k27"/>
+<circle cx="104" cy="235" r="4" fill="#e69f00" class="k27"/>
+<circle cx="115" cy="235" r="4" fill="#e69f00" class="k27"/>
+<circle cx="126" cy="235" r="4" fill="#e69f00" class="k27"/>
+<circle cx="137" cy="235" r="4" fill="#e69f00" class="k27"/>
+<circle cx="148" cy="235" r="4" fill="#e69f00" class="k27"/>
+<circle cx="159" cy="235" r="4" fill="#e69f00" class="k27"/>
+<circle cx="170" cy="235" r="4" fill="#e69f00" class="k27"/>
+<circle cx="181" cy="235" r="4" fill="#e69f00" class="k28"/>
+<circle cx="192" cy="235" r="4" fill="#e69f00" class="k28"/>
+<circle cx="203" cy="235" r="4" fill="#e69f00" class="k29"/>
+<circle cx="214" cy="235" r="4" fill="#e69f00" class="k30"/>
+<circle cx="225" cy="235" r="4" fill="#e69f00" class="k31"/>
+<circle cx="236" cy="235" r="4" fill="#e69f00" class="k32"/>
+<circle cx="247" cy="235" r="4" fill="#e69f00" class="k32"/>
+<circle cx="258" cy="235" r="4" fill="#e69f00" class="k32"/>
+<circle cx="269" cy="235" r="4" fill="#e69f00" class="k33"/>
+<circle cx="280" cy="235" r="4" fill="#e69f00" class="k33"/>
+<circle cx="291" cy="235" r="4" fill="#e69f00" class="k33"/>
+<circle cx="38" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="49" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="60" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="71" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="82" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="93" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="104" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="115" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="126" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="137" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="148" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="159" cy="246" r="4" fill="#e69f00" class="k33"/>
+<circle cx="170" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="181" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="192" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="203" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="214" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="225" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="236" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="247" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="258" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="269" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="280" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="291" cy="246" r="4" fill="#e69f00" class="k34"/>
+<circle cx="38" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="49" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="60" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="71" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="82" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="93" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="104" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="115" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="126" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="137" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="148" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="159" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="170" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="181" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="192" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="203" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="214" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="225" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="236" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="247" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="258" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="269" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="280" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="291" cy="257" r="4" fill="#e69f00" class="k34"/>
+<circle cx="38" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="49" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="60" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="71" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="82" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="93" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="104" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="115" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="126" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="137" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="148" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="159" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="170" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="181" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="192" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="203" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="214" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="225" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="236" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="247" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="258" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="269" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="280" cy="268" r="4" fill="#e69f00" class="k34"/>
+<circle cx="291" cy="268" r="4" fill="#e69f00" class="k29"/>
+<circle cx="38" cy="290" r="5" fill="#0072b2"/>
+<text x="50" y="295" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#59636e" class="">sales</text>
+<circle cx="112" cy="290" r="5" fill="#e69f00"/>
+<text x="124" y="295" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#59636e" class="">price records</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k35">150,001</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k36">100,001</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k37">50,001</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k38">25,001</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k39">12,501</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k40">6,251</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k41">3,127</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k42">1,563</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k43">783</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k44">391</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k45">197</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k46">99</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k47">51</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k48">25</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k49">13</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k50">7</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k51">5</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k52">3</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k53">150,001</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k54">100,001</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k55">50,001</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k56">25,001</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k57">12,501</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k58">6,251</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k59">3,127</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k60">1,563</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k61">783</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k62">391</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k63">197</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k64">99</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k65">51</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k66">25</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k67">13</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k68">7</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k69">5</text>
+<text x="32" y="350" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" text-anchor="start" fill="#1f2328" class="k70">3</text>
+<text x="32" y="376" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636e" class="">rows left</text>
+<g class="k71"><rect x="324" y="78" width="288" height="152" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="340" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#1f2328" class="">Case A</text>
+<text x="596" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#00795a" class="">latest price: correct</text>
+<path d="M348 182 H588" stroke="#59636e" stroke-width="1.5"/>
+<text x="380" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636e" class="">time 1</text>
+<text x="468" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636e" class="">time 2</text>
+<text x="556" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636e" class="">time 3</text>
+<circle cx="380" cy="182" r="15" fill="#e69f00"/>
+<text x="380" y="187" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328" class="">10</text>
+<circle cx="468" cy="182" r="15" fill="#e69f00"/>
+<text x="468" y="187" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328" class="">20</text>
+<path d="M556 148 V182" stroke="#0072b2" stroke-width="2"/>
+<rect x="532" y="124" width="48" height="24" rx="6" fill="#0072b2"/>
+<text x="556" y="141" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff" class="">sale</text>
+<path d="M468 163 Q468 136 524 136" fill="none" stroke="#00795a" stroke-width="2.5" stroke-dasharray="5 4"/>
+<path d="M529 136 l-9 -5 v10 z" fill="#00795a"/></g>
+<g class="k72"><rect x="324" y="244" width="288" height="152" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="340" y="270" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#1f2328" class="">Case B</text>
+<text x="596" y="270" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#c04f00" class="">latest price: from the future</text>
+<path d="M348 348 H588" stroke="#59636e" stroke-width="1.5"/>
+<text x="380" y="384" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636e" class="">time 1</text>
+<text x="468" y="384" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636e" class="">time 2</text>
+<text x="556" y="384" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636e" class="">time 3</text>
+<circle cx="380" cy="348" r="15" fill="#e69f00"/>
+<text x="380" y="353" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328" class="">10</text>
+<circle cx="556" cy="348" r="15" fill="#e69f00"/>
+<text x="556" y="353" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328" class="">20</text>
+<path d="M468 314 V348" stroke="#0072b2" stroke-width="2"/>
+<rect x="444" y="290" width="48" height="24" rx="6" fill="#0072b2"/>
+<text x="468" y="307" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff" class="">sale</text>
+<path d="M556 329 Q556 302 500 302" fill="none" stroke="#c04f00" stroke-width="2.5" stroke-dasharray="5 4"/>
+<path d="M495 302 l9 -5 v10 z" fill="#c04f00"/></g>
+<text x="640" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#1f2328" class="">Repair</text>
+<text x="804" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2328" class="">A</text>
+<text x="856" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2328" class="">B</text>
+<text x="908" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2328" class="">Full</text>
+<path d="M640 104 H930" stroke="#d0d7de"/>
+<text x="640" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#1f2328" class="">Join on product</text>
+<text x="640" y="160" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400" text-anchor="start" fill="#59636e" class="">plain_join</text>
+<g class="k73"><g transform="translate(804 142)"><circle r="16" fill="#c04f00" fill-opacity=".14"/><path d="M-6 -6 L6 6 M6 -6 L-6 6" fill="none" stroke="#c04f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g class="k74"><g transform="translate(856 142)"><circle r="16" fill="#c04f00" fill-opacity=".14"/><path d="M-6 -6 L6 6 M6 -6 L-6 6" fill="none" stroke="#c04f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g class="k75"><g transform="translate(908 142)"><circle r="16" fill="#c04f00" fill-opacity=".14"/><path d="M-6 -6 L6 6 M6 -6 L-6 6" fill="none" stroke="#c04f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<path d="M640 188 H930" stroke="#d0d7de"/>
+<text x="640" y="224" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#1f2328" class="">Keep latest price</text>
+<text x="640" y="244" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400" text-anchor="start" fill="#59636e" class="">keep_latest</text>
+<g class="k76"><g transform="translate(804 226)"><circle r="16" fill="#00795a" fill-opacity=".14"/><path d="M-7 0 L-2 5 L7 -6" fill="none" stroke="#00795a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g class="k77"><g transform="translate(856 226)"><circle r="16" fill="#c04f00" fill-opacity=".14"/><path d="M-6 -6 L6 6 M6 -6 L-6 6" fill="none" stroke="#c04f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g class="k78"><g transform="translate(908 226)"><circle r="16" fill="#c04f00" fill-opacity=".14"/><path d="M-6 -6 L6 6 M6 -6 L-6 6" fill="none" stroke="#c04f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<path d="M640 272 H930" stroke="#d0d7de"/>
+<text x="640" y="308" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#1f2328" class="">Match sale time</text>
+<text x="640" y="328" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400" text-anchor="start" fill="#59636e" class="">by_sale_time</text>
+<g class="k79"><g transform="translate(804 310)"><circle r="16" fill="#00795a" fill-opacity=".14"/><path d="M-7 0 L-2 5 L7 -6" fill="none" stroke="#00795a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g class="k80"><g transform="translate(856 310)"><circle r="16" fill="#00795a" fill-opacity=".14"/><path d="M-7 0 L-2 5 L7 -6" fill="none" stroke="#00795a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g class="k81"><g transform="translate(908 310)"><circle r="16" fill="#00795a" fill-opacity=".14"/><path d="M-7 0 L-2 5 L7 -6" fill="none" stroke="#00795a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="32" y="426" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#59636e" class="">Replayed from a real run on invented data. 30 and 31 deletions tried.</text>
+</svg>

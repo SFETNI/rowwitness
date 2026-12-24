@@ -1,0 +1,3 @@
+# Versions the project is tested with. NumPy comes with pandas and is pinned for repeatability.
+pandas==2.2.3
+numpy==2.3.5

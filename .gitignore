@@ -1,0 +1,14 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.hypothesis/
+
+# Generated exports
+out/
+
+# Local working notes and the original prototype archive
+START-HERE.md
+REVIEW.md
+RowWitness-Prompt.md
+ReproTable-2027.zip
